@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>The Terminal: Your First Command | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-1" data-inema-track="1" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e o Terminal                 -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is the Terminal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">
         Think of the terminal as a <strong class="text-emerald-400">chat with the computer</strong>. Instead of clicking icons and menus, you type commands as text and the computer responds. It’s like sending a WhatsApp message, but to your machine. You type "list the files," and it lists them. You type "create a folder," and it creates one.
       </p>
 <!-- SVG: Terminal vs Interface Grafica -->
@@ -270,7 +270,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Terminal Is a Chat
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t1-p2">Imagine you have an extremely obedient assistant. It doesn’t understand gestures or clicks. But if you write exactly what you want, it does it right away. That assistant is the terminal.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t1-p2">Imagine you have an extremely obedient assistant. It doesn’t understand gestures or clicks. But if you write exactly what you want, it does it right away. That assistant is the terminal.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>You type:</strong> one command (e.g., <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">ls</code>)</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>It replies:</strong> the result (the list of files)</span></li>
@@ -282,24 +282,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Different names, same thing
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t1-p3">You’ll hear several names: <strong>Terminal</strong>, <strong>Command Prompt</strong>, <strong>CMD</strong>, <strong>PowerShell</strong>, <strong>Shell</strong>, <strong>Console</strong>. They're all variations on the same idea: a text window for talking to the computer. On Mac and Linux, the most common is Terminal (with Bash or Zsh). On Windows, it's Command Prompt (CMD) or PowerShell.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t1-p3">You’ll hear several names: <strong>Terminal</strong>, <strong>Command Prompt</strong>, <strong>CMD</strong>, <strong>PowerShell</strong>, <strong>Shell</strong>, <strong>Console</strong>. They're all variations on the same idea: a text window for talking to the computer. On Mac and Linux, the most common is Terminal (with Bash or Zsh). On Windows, it's Command Prompt (CMD) or PowerShell.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Abrindo o Terminal                 -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Opening the Terminal on Your Computer</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">
         The first step is <strong class="text-emerald-400">find and open the terminal</strong>. Each operating system has its own, but they all work the same way: you type, the computer responds.
       </p>
 <!-- Timeline: Passo a passo por OS -->
@@ -366,36 +366,36 @@
 <p class="text-neutral-400 mt-3"># On Windows PowerShell:</p>
 <p class="text-emerald-400">PS C:\Users\SeuNome&gt;</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m1-1-t2-p2">O <strong class="text-blue-400">$</strong> (or <strong class="text-blue-400">&gt;</strong> on Windows) and means the terminal is waiting for you to type. It's like a blinking cursor in a text box.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m1-1-t2-p2">O <strong class="text-blue-400">$</strong> (or <strong class="text-blue-400">&gt;</strong> on Windows) and means the terminal is waiting for you to type. It's like a blinking cursor in a text box.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t2-p3"><strong>Problem:</strong> "I opened the terminal and it closed on its own." <br/><strong>Solution:</strong> This happens when you accidentally double-click a .bat or .sh file. The terminal opened using the methods above waits for your commands. If you closed it, open it again using your operating system's method.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t2-p3"><strong>Problem:</strong> "I opened the terminal and it closed on its own." <br/><strong>Solution:</strong> This happens when you accidentally double-click a .bat or .sh file. The terminal opened using the methods above waits for your commands. If you closed it, open it again using your operating system's method.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Navegacao                          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Navigating Folders: cd, ls, pwd</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">
         In File Explorer, you click folders to open them. In the terminal, you do the same thing with commands. Think of the terminal as a <strong class="text-emerald-400">blind file explorer</strong>: it only knows where it is if you ask, and only goes where you tell it.
       </p>
 <!-- Comando pwd -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">pwd</code> - Where am I?</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-1-t3-p2">"Print Working Directory". Shows the full path of your current location.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-1-t3-p2">"Print Working Directory". Shows the full path of your current location.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ pwd</p>
 <p class="text-neutral-300">/home/usuario</p>
@@ -405,7 +405,7 @@
 <!-- Comando ls -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">ls</code> - What's here?</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-1-t3-p3">"List". Lists all files and folders in the current directory.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-1-t3-p3">"List". Lists all files and folders in the current directory.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ ls</p>
 <p class="text-neutral-300">Desktop    Documents    Downloads    Music    Pictures</p>
@@ -422,7 +422,7 @@
 <!-- Comando cd -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">cd</code> - Go to another folder</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-1-t3-p4">"Change Directory". Changes to a different folder.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-1-t3-p4">"Change Directory". Changes to a different folder.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Go to the Documents folder</p>
 <p class="text-emerald-400">$ cd Documents</p>
@@ -442,7 +442,7 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: Tab autocomplete
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t3-p5">When typing folder or file names, press the <strong class="text-primary">Tab</strong> to autocomplete. For example, type <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">cd Doc</code> and press Tab. The terminal completes it to <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">cd Documents/</code>. This prevents typos and saves time.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t3-p5">When typing folder or file names, press the <strong class="text-primary">Tab</strong> to autocomplete. For example, type <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">cd Doc</code> and press Tab. The terminal completes it to <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">cd Documents/</code>. This prevents typos and saves time.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -463,21 +463,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Operacoes com Arquivos             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Creating and Manipulating Files</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">
         Now that you know how to navigate folders, it’s time to <strong class="text-emerald-400">create, copy, move, and delete</strong> things. In the file explorer, you right-click &gt; "New Folder." In the terminal, you type a command and that's it.
       </p>
 <!-- mkdir -->
@@ -524,7 +524,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> BE CAREFUL with rm
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t4-p2">The command <code class="font-mono text-sm text-red-400">rm</code> <strong>deletes permanently</strong>. There’s no trash can, no Ctrl+Z. Before you run <code class="font-mono text-sm text-red-400">rm -r</code>, check three times that the path is correct. <strong>Never</strong> run <code class="font-mono text-sm text-red-400">rm -rf /</code> (this deletes EVERYTHING on the computer).</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t4-p2">The command <code class="font-mono text-sm text-red-400">rm</code> <strong>deletes permanently</strong>. There’s no trash can, no Ctrl+Z. Before you run <code class="font-mono text-sm text-red-400">rm -r</code>, check three times that the path is correct. <strong>Never</strong> run <code class="font-mono text-sm text-red-400">rm -rf /</code> (this deletes EVERYTHING on the computer).</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center">
@@ -549,21 +549,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Editores no Terminal               -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Editors: nano and VS Code</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">
         Creating an empty file is easy. But how do you add content to it? You have two options: edit <strong class="text-emerald-400">directly in the terminal</strong> (with nano) or open it in a <strong class="text-emerald-400">visual editor</strong> (such as VS Code). Both approaches work. The choice depends on the situation.
       </p>
 <!-- nano -->
@@ -575,7 +575,7 @@
 <p class="text-neutral-400"># Open or create a file with nano</p>
 <p class="text-emerald-400">$ nano index.html</p>
 </div>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t5-p2">nano opens inside the terminal itself. You type as usual. The shortcuts appear at the bottom:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t5-p2">nano opens inside the terminal itself. You type as usual. The shortcuts appear at the bottom:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">  GNU nano 7.2      index.html</p>
 <p class="text-emerald-400">&lt;html&gt;</p>
@@ -588,7 +588,7 @@
 <!-- VS Code -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">VS Code: Visual editor accessed through the terminal</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-1-t5-p3">If you have VS Code installed, you can open any file or folder directly from the terminal:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-1-t5-p3">If you have VS Code installed, you can open any file or folder directly from the terminal:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Open a specific file in VS Code</p>
 <p class="text-emerald-400">$ code index.html</p>
@@ -617,21 +617,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Exercicio Pratico                  -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Exercise: Build Your First Project</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">
         Time to practice everything together. You’ll create the <strong class="text-emerald-400">web project folder structure</strong> using only the terminal. By the end, you'll have a folder and file structure ready to start coding.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -707,12 +707,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> Congratulations!
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t6-p2">If you managed to create this entire structure without leaving the terminal, you’ve mastered the fundamental commands. From now on, you’ll use these same commands in every upcoming module. In the next one, you’ll learn how to <strong class="text-emerald-400">save versions of your work</strong> with Git.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t6-p2">If you managed to create this entire structure without leaving the terminal, you’ve mastered the fundamental commands. From now on, you’ll use these same commands in every upcoming module. In the next one, you’ll learn how to <strong class="text-emerald-400">save versions of your work</strong> with Git.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -787,8 +787,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Projeto: Sua Primeira Pagina | Do Zero ao Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Do Zero ao Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -212,7 +212,7 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-4" data-inema-track="1" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1" id="conteudo">
 <!-- SVG PIPELINE: codigo -> commit -> push -> Pages -> URL publica -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Pipeline do projeto: do codigo no editor ao commit, push, ativacao do GitHub Pages e URL publica no ar" class="w-full h-auto" role="img" viewbox="0 0 880 200">
@@ -271,19 +271,19 @@
 <!-- ============================================ -->
 <!-- TOPICO 1: Criar o repositorio                -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Criar o Repositorio</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">
         Todo projeto comeca com um <strong class="text-emerald-400">repositorio</strong>: uma pasta versionada pelo Git e guardada no GitHub. Voce pode criar de duas formas: pelo site do GitHub (clicando) ou pelo terminal (digitando). As duas chegam no mesmo lugar. Vamos ver as duas.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: O repositorio e uma gaveta com etiqueta
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t1-p2">Imagine uma gaveta com o nome do seu projeto na frente. Tudo que pertence ao site entra nela: os arquivos, o historico das versoes, as etiquetas. O GitHub e o movel cheio dessas gavetas, na nuvem. Criar o repositorio e so abrir uma gaveta nova e colar a etiqueta com o nome.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t1-p2">Imagine uma gaveta com o nome do seu projeto na frente. Tudo que pertence ao site entra nela: os arquivos, o historico das versoes, as etiquetas. O GitHub e o movel cheio dessas gavetas, na nuvem. Criar o repositorio e so abrir uma gaveta nova e colar a etiqueta com o nome.</p>
 </div>
 <!-- Caminho A: pelo site -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -300,7 +300,7 @@
 <!-- Caminho B: pelo terminal -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Caminho B: pelo terminal</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-4-t1-p3">Se voce tem o <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">gh</code> (GitHub CLI) instalado, da pra criar tudo de uma vez. Senao, da pra fazer com Git puro e depois conectar.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-4-t1-p3">Se voce tem o <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">gh</code> (GitHub CLI) instalado, da pra criar tudo de uma vez. Senao, da pra fazer com Git puro e depois conectar.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Opcao 1: com o GitHub CLI (cria local + remoto de uma vez)</p>
 <p class="text-emerald-400">$ gh repo create minha-landing --public --clone</p>
@@ -317,7 +317,7 @@
 <!-- Estrutura de pastas -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Estrutura de pastas do projeto</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-4-t1-p4">Para uma landing page simples, voce so precisa de tres coisas: a pagina, o estilo e uma pasta para imagens. Limpo e direto.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-4-t1-p4">Para uma landing page simples, voce so precisa de tres coisas: a pagina, o estilo e uma pasta para imagens. Limpo e direto.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">minha-landing/</p>
 <p class="text-neutral-300">  ├── index.html</p>
@@ -331,31 +331,31 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Erro Comum
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t1-p5"><strong>Problema:</strong> criou o repositorio como <strong>Private</strong> e o GitHub Pages nao publica. <br/><strong>Solucao:</strong> no plano gratuito, o Pages so funciona em repositorio publico. Va em <strong>Settings &gt; General &gt; Danger Zone &gt; Change visibility</strong> e troque para <strong>Public</strong>. Ou crie um repositorio novo ja como Public.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t1-p5"><strong>Problema:</strong> criou o repositorio como <strong>Private</strong> e o GitHub Pages nao publica. <br/><strong>Solucao:</strong> no plano gratuito, o Pages so funciona em repositorio publico. Va em <strong>Settings &gt; General &gt; Danger Zone &gt; Change visibility</strong> e troque para <strong>Public</strong>. Ou crie um repositorio novo ja como Public.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: HTML basico                        -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">HTML Basico: o Minimo Para Funcionar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">
         HTML e a <strong class="text-emerald-400">estrutura</strong> da pagina: titulos, paragrafos, imagens, links. Cada pedaco fica dentro de uma <strong class="text-emerald-400">tag</strong>, que abre com <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;tag&gt;</code> e fecha com <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;/tag&gt;</code>. Voce nao precisa decorar tudo. Com meia duzia de tags ja monta uma pagina que funciona.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: tags sao caixas que se encaixam
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t2-p2">Pense em caixas dentro de caixas. A caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;html&gt;</code> guarda a pagina inteira. Dentro dela tem a caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;head&gt;</code> (informacoes que o navegador le) e a caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;body&gt;</code> (o que aparece na tela). Cada caixa que voce abre, voce precisa fechar.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t2-p2">Pense em caixas dentro de caixas. A caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;html&gt;</code> guarda a pagina inteira. Dentro dela tem a caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;head&gt;</code> (informacoes que o navegador le) e a caixa <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">&lt;body&gt;</code> (o que aparece na tela). Cada caixa que voce abre, voce precisa fechar.</p>
 </div>
 <!-- index.html simples -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -371,7 +371,7 @@
 <p class="text-neutral-300">    &lt;h1&gt;Ola, eu sou o Joao&lt;/h1&gt;</p>
 <p class="text-neutral-300">    &lt;p&gt;Bem-vindo a minha primeira pagina.&lt;/p&gt;</p>
 <p class="text-neutral-300">    &lt;img src="img/foto.jpg" alt="Minha foto"&gt;</p>
-<p class="text-neutral-300">    &lt;a href="https://inema.club"&gt;Meu link&lt;/a&gt;</p>
+<p class="text-neutral-300">    &lt;a href="https://ARCKHÉ AI"&gt;Meu link&lt;/a&gt;</p>
 <p class="text-neutral-300">  &lt;/body&gt;</p>
 <p class="text-neutral-300">&lt;/html&gt;</p>
 </div>
@@ -392,42 +392,42 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Dica: teste abrindo o arquivo
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t2-p3">Antes de publicar, abra o <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">index.html</code> direto no navegador (clique duas vezes no arquivo ou rode <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">open index.html</code> no Mac, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">xdg-open index.html</code> no Linux). Se aparece certo no seu computador, vai aparecer certo no ar.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t2-p3">Antes de publicar, abra o <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">index.html</code> direto no navegador (clique duas vezes no arquivo ou rode <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">open index.html</code> no Mac, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">xdg-open index.html</code> no Linux). Se aparece certo no seu computador, vai aparecer certo no ar.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Erro Comum
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t2-p4"><strong>Problema:</strong> a imagem nao aparece, so um quadrado quebrado. <br/><strong>Solucao:</strong> o caminho em <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">src</code> precisa bater com o lugar real do arquivo. Se a foto esta em <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">img/foto.jpg</code>, escreva exatamente isso. Maiusculas importam: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">Foto.JPG</code> e diferente de <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">foto.jpg</code> no servidor.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t2-p4"><strong>Problema:</strong> a imagem nao aparece, so um quadrado quebrado. <br/><strong>Solucao:</strong> o caminho em <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">src</code> precisa bater com o lugar real do arquivo. Se a foto esta em <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">img/foto.jpg</code>, escreva exatamente isso. Maiusculas importam: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">Foto.JPG</code> e diferente de <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">foto.jpg</code> no servidor.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: CSS basico                         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">CSS Basico: Deixar Apresentavel</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">
         Se o HTML e a estrutura, o <strong class="text-emerald-400">CSS</strong> e a aparencia: cores, fontes, espacamento, alinhamento. Voce escreve o estilo num arquivo <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">style.css</code> e o conecta ao HTML com uma linha. Pronto: a mesma pagina sai do "documento sem graca" para uma landing apresentavel.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: CSS e a roupa da pagina
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t3-p2">O HTML e o corpo: cabeca, tronco, bracos. O CSS e a roupa que voce veste nesse corpo: a cor, o tamanho, o caimento. O mesmo HTML pode usar mil estilos diferentes, do mesmo jeito que voce troca de roupa sem trocar de corpo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t3-p2">O HTML e o corpo: cabeca, tronco, bracos. O CSS e a roupa que voce veste nesse corpo: a cor, o tamanho, o caimento. O mesmo HTML pode usar mil estilos diferentes, do mesmo jeito que voce troca de roupa sem trocar de corpo.</p>
 </div>
 <!-- Conectar o CSS -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Passo 1: conectar o <code class="text-emerald-400 font-mono">style.css</code> ao HTML</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-4-t3-p3">Dentro do <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">&lt;head&gt;</code> da sua <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">index.html</code>, adicione esta linha:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-4-t3-p3">Dentro do <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">&lt;head&gt;</code> da sua <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">index.html</code>, adicione esta linha:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">&lt;link rel="stylesheet" href="style.css"&gt;</p>
 </div>
@@ -456,7 +456,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Como ler um seletor
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m1-4-t3-p4">Cada bloco de CSS tem tres partes:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t3-p4">Cada bloco de CSS tem tres partes:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>Seletor</strong> (<code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">h1</code>): em quem aplicar.</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>Propriedade</strong> (<code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">color</code>): o que mudar.</span></li>
@@ -483,21 +483,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Publicar no GitHub Pages           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Publicar no GitHub Pages</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">
         Esta e a parte magica: o <strong class="text-emerald-400">GitHub Pages</strong> pega os arquivos do seu repositorio e os serve como um site de verdade, de graca, com uma URL publica. Sao tres movimentos: enviar os arquivos (commit + push), ligar o Pages, e ver no ar.
       </p>
 <!-- Timeline de publicacao -->
@@ -551,7 +551,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> O que voce vai ver na tela
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m1-4-t4-p2">Depois de salvar, a propria pagina de Pages mostra uma caixa verde:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t4-p2">Depois de salvar, a propria pagina de Pages mostra uma caixa verde:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">✓ Your site is live at</p>
 <p class="text-blue-400">https://seu-usuario.github.io/minha-landing/</p>
@@ -563,32 +563,32 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Erro Comum
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t4-p3"><strong>Problema:</strong> abriu a URL e apareceu uma pagina <strong>404</strong>. <br/><strong>Solucao:</strong> normalmente e porque o arquivo nao se chama <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">index.html</code> (o Pages procura por esse nome), ou voce ainda esta nos primeiros segundos da publicacao. Confirme o nome do arquivo, espere 1-2 minutos e atualize a pagina com Ctrl+F5.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t4-p3"><strong>Problema:</strong> abriu a URL e apareceu uma pagina <strong>404</strong>. <br/><strong>Solucao:</strong> normalmente e porque o arquivo nao se chama <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">index.html</code> (o Pages procura por esse nome), ou voce ainda esta nos primeiros segundos da publicacao. Confirme o nome do arquivo, espere 1-2 minutos e atualize a pagina com Ctrl+F5.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Dominio personalizado (opcional)   -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Dominio Personalizado</h2>
 <span class="px-3 py-1 bg-primary/10 border border-primary/40 text-primary text-xs font-semibold rounded-full">OPCIONAL</span>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">
         A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">seu-usuario.github.io</code> ja funciona perfeitamente. Mas se voce quiser um endereco proprio, tipo <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">meunome.com.br</code>, da pra conectar um dominio personalizado. Isso e <strong class="text-primary">opcional</strong> e custa o preco do dominio (poucos reais por ano). Pule este topico se ainda nao quiser gastar.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: dominio e o endereco bonito
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t5-p2">O GitHub te da um endereco que funciona mas e comprido. Um dominio e como trocar "Rua 3, Quadra 12, Lote 4" por "Casa do Joao". O lugar e o mesmo, so o nome ficou facil de lembrar e de passar para os outros.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t5-p2">O GitHub te da um endereco que funciona mas e comprido. Um dominio e como trocar "Rua 3, Quadra 12, Lote 4" por "Casa do Joao". O lugar e o mesmo, so o nome ficou facil de lembrar e de passar para os outros.</p>
 </div>
 <!-- Passos do dominio -->
 <div class="space-y-6 mb-6">
@@ -637,24 +637,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Dica: comece sem dominio
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t5-p3">Nao precisa comprar dominio para concluir este projeto. A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">github.io</code> ja conta como "site no ar". O dominio proprio e um upgrade que voce faz quando quiser deixar o endereco mais profissional.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t5-p3">Nao precisa comprar dominio para concluir este projeto. A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">github.io</code> ja conta como "site no ar". O dominio proprio e um upgrade que voce faz quando quiser deixar o endereco mais profissional.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Exercicio final                    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-4#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Exercicio Final: Sua Landing no Ar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">
         Agora voce faz tudo junto, do zero ate a URL publica. Siga o checklist na ordem. Ao terminar, voce vai ter um site de verdade na internet, feito por voce, com endereco proprio para compartilhar.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -738,12 +738,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> Parabens, voce fechou a Trilha 1!
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-4-t6-p2">Voce saiu do zero e colocou um site no ar usando terminal, Git, GitHub e GitHub Pages. Esse e exatamente o caminho que profissionais usam todos os dias. Na <strong class="text-primary">Trilha 2</strong>, voce vai subir de nivel com deploy moderno: Vercel, banco de dados na nuvem, APIs e variaveis de ambiente.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t6-p2">Voce saiu do zero e colocou um site no ar usando terminal, Git, GitHub e GitHub Pages. Esse e exatamente o caminho que profissionais usam todos os dias. Na <strong class="text-primary">Trilha 2</strong>, voce vai subir de nivel com deploy moderno: Vercel, banco de dados na nuvem, APIs e variaveis de ambiente.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
@@ -818,8 +818,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

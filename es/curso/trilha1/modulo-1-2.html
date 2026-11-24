@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Git: guarda tu trabajo | De cero al deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">De cero al deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-2" data-inema-track="1" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e controle de versao         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Qué es el control de versiones</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p1">
         Imagina un <strong class="text-emerald-400">Ctrl+Z infinito</strong> para todo tu proyecto. No solo para el último carácter que escribiste, sino para cualquier punto del historial: ayer por la mañana, la semana pasada, antes de ese cambio que lo rompió todo. Eso es control de versiones. Git guarda una <strong class="text-emerald-400">línea de tiempo</strong> de tu proyecto, y cada vez que guardas (un "commit"), creas un punto al que siempre puedes volver.
       </p>
 <!-- SVG: Linha do tempo de commits -->
@@ -275,7 +275,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: un Ctrl+Z infinito
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-2-t1-p2">En un editor de texto, Ctrl+Z deshace lo último que escribiste. Pero si cierras el programa, el historial desaparece. Git es como un Ctrl+Z que <strong>nunca</strong> se aplica y funciona para todo el proyecto.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-2-t1-p2">En un editor de texto, Ctrl+Z deshace lo último que escribiste. Pero si cierras el programa, el historial desaparece. Git es como un Ctrl+Z que <strong>nunca</strong> se aplica y funciona para todo el proyecto.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Cada vez que guardas, se convierte en una <strong>foto</strong> del proyecto en ese momento</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Puedes mirar cualquier foto antigua y ver qué cambió</span></li>
@@ -287,24 +287,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Por qué existe Git
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-2-t1-p3">Antes de Git, la gente guardaba carpetas llamadas <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final-2</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final-AGORA-VAI</code>. Un desastre. Git lo resuelve: guarda todas las versiones de forma organizada, muestra exactamente qué cambió entre una y otra y permite que varias personas trabajen en el mismo proyecto sin estorbarse.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-2-t1-p3">Antes de Git, la gente guardaba carpetas llamadas <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final-2</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">projeto-final-AGORA-VAI</code>. Un desastre. Git lo resuelve: guarda todas las versiones de forma organizada, muestra exactamente qué cambió entre una y otra y permite que varias personas trabajen en el mismo proyecto sin estorbarse.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Instalar o Git                     -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Instalando y configurando Git</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p1">
         Antes de usar Git, necesitas <strong class="text-emerald-400">instalarlo</strong> y decir quién eres (nombre y email). Esto se hace una sola vez por computadora. Cada sistema operativo tiene su manera, pero al final el resultado es el mismo: el comando <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">git</code> empieza a funcionar en la terminal.
       </p>
 <!-- Timeline: instalacao por OS -->
@@ -377,24 +377,24 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-2-t2-p2"><strong>Problema:</strong> Escribes <code class="font-mono text-sm text-red-400">git --version</code> y aparece "git: command not found" (o "no se reconoce como comando"). <br/><strong>Solución:</strong> Git no se instaló, o la terminal antigua no «vio» la instalación. Cierra la terminal y vuelve a abrirla. Si aun así no funciona, repite la instalación de tu sistema operativo siguiendo los pasos anteriores.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-2-t2-p2"><strong>Problema:</strong> Escribes <code class="font-mono text-sm text-red-400">git --version</code> y aparece "git: command not found" (o "no se reconoce como comando"). <br/><strong>Solución:</strong> Git no se instaló, o la terminal antigua no «vio» la instalación. Cierra la terminal y vuelve a abrirla. Si aun así no funciona, repite la instalación de tu sistema operativo siguiendo los pasos anteriores.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: O ciclo basico                     -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">El ciclo básico: init, add, commit</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p1">
         Hay un ciclo de tres pasos que vas a repetir mil veces en la vida: <strong class="text-emerald-400">iniciar</strong> el control de versiones en una carpeta, <strong class="text-emerald-400">preparar</strong> los archivos que cambiaron, y <strong class="text-emerald-400">hacer commit</strong> (guardar la foto). Piensa en cada commit como tomar una <strong>foto del proyecto</strong>: tú eliges qué entra en la foto y luego la tomas con una leyenda.
       </p>
 <!-- SVG: fluxo working -> staging -> commit -->
@@ -449,7 +449,7 @@
 <!-- git init -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git init</code> - Iniciar el control de versiones</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t3-p2">Dentro de la carpeta del proyecto, este comando crea un repositorio Git (una carpeta oculta <code class="font-mono">.git</code>) que guardará todo el historial.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t3-p2">Dentro de la carpeta del proyecto, este comando crea un repositorio Git (una carpeta oculta <code class="font-mono">.git</code>) que guardará todo el historial.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git init</p>
 <p class="text-neutral-300">Initialized empty Git repository in /home/usuario/meu-site/.git/</p>
@@ -458,7 +458,7 @@
 <!-- git status -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git status</code> - Ver la situación</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t3-p3">Muestra qué archivos cambiaron y aún no se guardaron. Úsalo siempre que tengas dudas.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t3-p3">Muestra qué archivos cambiaron y aún no se guardaron. Úsalo siempre que tengas dudas.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git status</p>
 <p class="text-neutral-300">On branch main</p>
@@ -520,27 +520,27 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Entendendo o que mudou             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Entender qué cambió: status, log, diff</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p1">
         Git no solo sirve para guardar. También te cuenta la <strong class="text-emerald-400">historia del proyecto</strong>: qué cambió ahora, qué cambió con el tiempo y exactamente qué líneas se modificaron. Tres comandos responden estas preguntas: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">status</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">log</code> e <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">diff</code>.
       </p>
 <!-- git status (de novo, foco em ler) -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git status</code> - Qué cambió ahora</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t4-p2">Después de editar un archivo que ya tiene un commit, el estado muestra que se modificó:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t4-p2">Después de editar un archivo que ya tiene un commit, el estado muestra que se modificó:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git status</p>
 <p class="text-neutral-300">On branch main</p>
@@ -552,7 +552,7 @@
 <!-- git log -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git log</code> - La historia completa</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t4-p3">Lista todos los commits, del más reciente al más antiguo, con autor, fecha y mensaje:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t4-p3">Lista todos los commits, del más reciente al más antiguo, con autor, fecha y mensaje:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git log</p>
 <p class="text-yellow-400">commit 7a8b9c2d (HEAD -&gt; main)</p>
@@ -572,7 +572,7 @@
 <!-- git diff -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git diff</code> - Exactamente qué líneas cambiaron</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t4-p4">Muestra línea por línea lo que se eliminó (en rojo, con <code class="font-mono">-</code>) y lo que se agregó (en verde, con <code class="font-mono">+</code>):</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t4-p4">Muestra línea por línea lo que se eliminó (en rojo, con <code class="font-mono">-</code>) y lo que se agregó (en verde, con <code class="font-mono">+</code>):</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git diff</p>
 <p class="text-neutral-300">diff --git a/index.html b/index.html</p>
@@ -593,28 +593,28 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Branches                           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Branches: realidades paralelas del proyecto</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p1">
         Una <strong class="text-emerald-400">branch</strong> (rama) es una copia paralela del proyecto donde puedes probar una idea sin modificar la versión principal. Es como tener un <strong class="text-emerald-400">borrador</strong>: si la idea funciona, la vuelves a integrar; si sale mal, la descartas y nada se ve afectado.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: realidades paralelas
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-2-t5-p2">Imagina que pudieras crear un universo paralelo de tu proyecto, probar allí una reforma descabellada y traerla al universo "real" solo si queda bien. La branch <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">main</code> y es la realidad principal (la que se publica); cada rama nueva es un universo de pruebas.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-2-t5-p2">Imagina que pudieras crear un universo paralelo de tu proyecto, probar allí una reforma descabellada y traerla al universo "real" solo si queda bien. La branch <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">main</code> y es la realidad principal (la que se publica); cada rama nueva es un universo de pruebas.</p>
 </div>
 <!-- SVG: branches -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -685,28 +685,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: .gitignore                          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">.gitignore: O Que Nunca Versionar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p1">
         No todo debe incluirse en Git. Las contraseñas, los archivos generados automáticamente y las carpetas enormes de dependencias solo estorban (y pueden ser peligrosos). El archivo <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">.gitignore</code> es una lista de lo que Git debe <strong class="text-emerald-400">ignorar por completo</strong>: finge que estos archivos ni siquiera existen.
       </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común (y peligroso)
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-2-t6-p2"><strong>Problema:</strong> Haces commit de un archivo <code class="font-mono text-sm text-red-400">.env</code> con la contraseña de la base de datos y lo subes a GitHub. Ahora la contraseña es pública para todo el mundo. <br/><strong>Solución:</strong> Crea el <code class="font-mono text-sm text-red-400">.gitignore</code> <strong>antes</strong> del primer commit y agrega <code class="font-mono text-sm text-red-400">.env</code> en él. Git nunca versionará este archivo y la contraseña quedará solo en tu máquina.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-2-t6-p2"><strong>Problema:</strong> Haces commit de un archivo <code class="font-mono text-sm text-red-400">.env</code> con la contraseña de la base de datos y lo subes a GitHub. Ahora la contraseña es pública para todo el mundo. <br/><strong>Solución:</strong> Crea el <code class="font-mono text-sm text-red-400">.gitignore</code> <strong>antes</strong> del primer commit y agrega <code class="font-mono text-sm text-red-400">.env</code> en él. Git nunca versionará este archivo y la contraseña quedará solo en tu máquina.</p>
 </div>
 <!-- o que ignorar -->
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
@@ -734,7 +734,7 @@
 <!-- exemplo de .gitignore -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Ejemplo de archivo <code class="text-emerald-400 font-mono">.gitignore</code></h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-2-t6-p3">Crea el archivo en la raíz del proyecto (<code class="font-mono">touch .gitignore</code>) y coloca dentro una regla por línea:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-2-t6-p3">Crea el archivo en la raíz del proyecto (<code class="font-mono">touch .gitignore</code>) y coloca dentro una regla por línea:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Dependencias instaladas</p>
 <p class="text-neutral-300">node_modules/</p>
@@ -756,12 +756,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: no hace falta memorizar
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-2-t6-p4">Hay <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.gitignore</code> listos para cada tipo de proyecto en el sitio <strong class="text-primary">gitignore.io</strong>. Escribes "node", "python", etc., y genera el archivo completo. Al principio, copia desde ahí y ve aprendiendo qué hace cada línea.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-2-t6-p4">Hay <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.gitignore</code> listos para cada tipo de proyecto en el sitio <strong class="text-primary">gitignore.io</strong>. Escribes "node", "python", etc., y genera el archivo completo. Al principio, copia desde ahí y ve aprendiendo qué hace cada línea.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
@@ -836,8 +836,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>APIs: Conectando servicios | Desde cero hasta el deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">De cero al deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-3" data-inema-track="2" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-3" data-ARCKHÉ-track="2" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e uma API                    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Qué es una API</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">
         API quiere decir <strong class="text-blue-400">Application Programming Interface</strong> (Interfaz de Programación de Aplicaciones). Parece complicado, pero la idea es sencilla: es una forma estandarizada de que un programa le pida cosas a otro. Tu sitio pide «dame el pronóstico del tiempo de hoy» y otro servicio responde, sin que tu sitio tenga que saber cómo se calculó esa información.
       </p>
 <!-- SVG: Cliente -> Requisicao -> Servidor/API -> Resposta JSON -->
@@ -275,7 +275,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el menú y el mesero del restaurante
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-3-t1-p2">Imagina que estás en un restaurante. No entras en la cocina para cocinar. Miras el <strong class="text-blue-400">menú</strong> (la lista de lo que puedes pedir), llama al <strong class="text-blue-400">mesero</strong> (hace el pedido) y recibe el plato listo. La cocina sigue oculta.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-3-t1-p2">Imagina que estás en un restaurante. No entras en la cocina para cocinar. Miras el <strong class="text-blue-400">menú</strong> (la lista de lo que puedes pedir), llama al <strong class="text-blue-400">mesero</strong> (hace el pedido) y recibe el plato listo. La cocina sigue oculta.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>El menú</strong> = la documentación de la API (lo que puedes solicitar)</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>El pedido al mesero</strong> = la solicitud (pides algo)</span></li>
@@ -287,24 +287,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Ya usas APIs sin darte cuenta
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t1-p3">Cuando un sitio muestra «Iniciar sesión con Google», se está comunicando con la API de Google. Cuando una app muestra un mapa, está usando la API de Google Maps. Cuando ves la cotización actualizada del dólar, hay una API detrás. Las APIs son la forma en que los servicios de Internet se comunican entre sí.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t1-p3">Cuando un sitio muestra «Iniciar sesión con Google», se está comunicando con la API de Google. Cuando una app muestra un mapa, está usando la API de Google Maps. Cuando ves la cotización actualizada del dólar, hay una API detrás. Las APIs son la forma en que los servicios de Internet se comunican entre sí.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Os verbos GET/POST/PUT/DELETE      -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Los verbos: GET, POST, PUT, DELETE</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p1">
         Toda solicitud tiene un <strong class="text-blue-400">verbo</strong> que indica la intención de la solicitud. Hay cuatro principales, y cada uno corresponde a una acción cotidiana: leer, crear, actualizar y borrar. Quienes ya trabajaron con bases de datos lo conocen como CRUD (Create, Read, Update, Delete).
       </p>
 <!-- Grid dos 4 verbos -->
@@ -342,36 +342,36 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: una libreta de contactos
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t2-p2">Piensa en una agenda de contactos en el celular. <strong class="text-blue-400">GET</strong> y es abrir y leer un contacto. <strong class="text-blue-400">POST</strong> y es agregar un contacto nuevo. <strong class="text-blue-400">PUT</strong> y editar el teléfono de un contacto que ya existe. <strong class="text-red-400">DELETE</strong> y es borrar el contacto. Son las cuatro cosas que haces con cualquier lista de datos.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t2-p2">Piensa en una agenda de contactos en el celular. <strong class="text-blue-400">GET</strong> y es abrir y leer un contacto. <strong class="text-blue-400">POST</strong> y es agregar un contacto nuevo. <strong class="text-blue-400">PUT</strong> y editar el teléfono de un contacto que ya existe. <strong class="text-red-400">DELETE</strong> y es borrar el contacto. Son las cuatro cosas que haces con cualquier lista de datos.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: GET no cambia nada
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t2-p3">Una regla de oro: un <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">GET</code> nunca debe modificar datos. Solo lee. Si necesitas crear, actualizar o borrar algo, usa POST, PUT o DELETE. Esto evita que un simple clic en "actualizar página" cause daños en el servidor.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t2-p3">Una regla de oro: un <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">GET</code> nunca debe modificar datos. Solo lee. Si necesitas crear, actualizar o borrar algo, usa POST, PUT o DELETE. Esto evita que un simple clic en "actualizar página" cause daños en el servidor.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Testar APIs com curl e Thunder/Postman -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Probar APIs: curl, Thunder Client y Postman</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">
         Antes de escribir una línea de código en tu sitio, es bueno <strong class="text-blue-400">probar la API</strong> para ver qué responde. Tienes tres opciones: el <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">curl</code> (en la terminal), Thunder Client (extensión de VS Code) y Postman (aplicación). Los tres hacen lo mismo: envían una solicitud y muestran la respuesta.
       </p>
 <!-- curl no terminal -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-blue-400 font-mono">curl</code> - probar desde el terminal</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-3-t3-p2">curl ya viene instalado en Mac, Linux y Windows moderno. Solo tienes que escribir la URL de la API:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-3-t3-p2">curl ya viene instalado en Mac, Linux y Windows moderno. Solo tienes que escribir la URL de la API:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Solicitud GET simple</p>
 <p class="text-blue-400">$ curl https://api.exemplo.com/usuarios/1</p>
@@ -402,7 +402,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla de Thunder Client
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m2-3-t3-p3">Thunder Client es una extensión gratuita de VS Code. La pantalla tiene tres partes:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m2-3-t3-p3">Thunder Client es una extensión gratuita de VS Code. La pantalla tiene tres partes:</p>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Arriba: un campo para elegir el verbo (GET, POST...) y pegar la URL, con un botón <strong>Send</strong>.</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>En el medio: pestañas para Headers, Body y Auth (cuando la API pide una contraseña o un token).</span></li>
@@ -428,21 +428,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Conectar o frontend a API do Supabase -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Conectar el Frontend a la API de Supabase</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p1">
         Ahora vamos a salir de la terminal y hacer la misma solicitud <strong class="text-blue-400">desde dentro de tu sitio</strong>, con JavaScript. La herramienta para eso es <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">fetch</code>, que ya viene en el navegador. En el módulo anterior creaste una base de datos en Supabase. Esta expone una API REST automática, así que puedes consultar tus datos directamente desde el frontend.
       </p>
 <!-- Timeline: passos da requisicao fetch -->
@@ -512,30 +512,30 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t4-p2"><strong>Problema:</strong> "La solicitud vuelve vacía o con un error de CORS / permisos." <br/><strong>Solución:</strong> En Supabase, activa las políticas RLS (Row Level Security) para permitir la lectura pública de la tabla y comprueba que la URL del proyecto y la clave anon sean correctas (sin espacios de más). La clave anon es segura para usar en el frontend; la clave <code class="font-mono text-sm">service_role</code> NUNCA debe ir al navegador.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t4-p2"><strong>Problema:</strong> "La solicitud vuelve vacía o con un error de CORS / permisos." <br/><strong>Solución:</strong> En Supabase, activa las políticas RLS (Row Level Security) para permitir la lectura pública de la tabla y comprueba que la URL del proyecto y la clave anon sean correctas (sin espacios de más). La clave anon es segura para usar en el frontend; la clave <code class="font-mono text-sm">service_role</code> NUNCA debe ir al navegador.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: APIs publicas uteis                -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">APIs públicas útiles: clima y código postal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">
         Hay miles de APIs públicas y gratuitas que puedes usar ahora mismo. Dos muy prácticas en Brasil: la de <strong class="text-blue-400">clima</strong> y es la de <strong class="text-blue-400">CEP</strong> (ViaCEP). Probemos las dos con fetch.
       </p>
 <!-- ViaCEP -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">ViaCEP - dirección a partir del código postal</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-3-t5-p2">Pasas el código postal en la URL y recibes la dirección completa. No necesitas una clave ni registrarte. Es ideal para completar formularios de dirección.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-3-t5-p2">Pasas el código postal en la URL y recibes la dirección completa. No necesitas una clave ni registrarte. Es ideal para completar formularios de dirección.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm mb-3">
 <p class="text-neutral-400"># Prueba en la terminal con curl</p>
 <p class="text-blue-400">$ curl https://viacep.com.br/ws/01001000/json/</p>
@@ -558,7 +558,7 @@
 <!-- Clima -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Clima - pronóstico del tiempo (Open-Meteo)</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-3-t5-p3">Open-Meteo es gratis y no pide una clave. Le pasas la latitud y la longitud y recibes la temperatura actual.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-3-t5-p3">Open-Meteo es gratis y no pide una clave. Le pasas la latitud y la longitud y recibes la temperatura actual.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Temperatura actual en São Paulo</p>
 <p class="text-blue-400">$ curl "https://api.open-meteo.com/v1/forecast?latitude=-23.55&amp;longitude=-46.63&amp;current=temperature_2m"</p>
@@ -571,30 +571,30 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: las API públicas son bibliotecas abiertas
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t5-p4">Una API pública es como una biblioteca de barrio: cualquiera entra, consulta un libro y se va, sin pagar. Algunas solo piden un registro (una "credencial", que es la clave de API) para controlar cuántas consultas haces al día. ViaCEP y Open-Meteo ni siquiera exigen credencial.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t5-p4">Una API pública es como una biblioteca de barrio: cualquiera entra, consulta un libro y se va, sin pagar. Algunas solo piden un registro (una "credencial", que es la clave de API) para controlar cuántas consultas haces al día. ViaCEP y Open-Meteo ni siquiera exigen credencial.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: dónde encontrar más APIs
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t5-p5">Busca listas de «public APIs» en GitHub. Hay APIs de cotización de monedas, feriados, frases motivacionales, datos de películas, Pokémon y mucho más. Empieza por las que no piden clave: es la forma más rápida de practicar fetch.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t5-p5">Busca listas de «public APIs» en GitHub. Hay APIs de cotización de monedas, feriados, frases motivacionales, datos de películas, Pokémon y mucho más. Empieza por las que no piden clave: es la forma más rápida de practicar fetch.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Tratamento de erros               -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-3#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-3#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Manejo de errores: status y try/catch</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">
         No todas las solicitudes tienen éxito. Se cae internet, falla el servidor, el código postal no existe. Por eso, todo código que se comunica con una API necesita <strong class="text-blue-400">manejar errores</strong>. Dos herramientas: leer el <strong class="text-blue-400">código de estado</strong> de la respuesta y envolver todo en un <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">try/catch</code>.
       </p>
 <!-- Codigos de status -->
@@ -612,7 +612,7 @@
 <p class="text-sm text-neutral-300"><strong>Error del servidor</strong><br/>La culpa es de la API, no tuya.</p>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p2">
         Una regla sencilla: los estados que empiezan con <strong class="text-emerald-400">2</strong> son éxitos, con <strong class="text-primary">4</strong> son errores tuyos (pediste algo mal), y con <strong class="text-red-400">5</strong> son errores del servidor.
       </p>
 <!-- Codigo com try/catch -->
@@ -661,12 +661,12 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-3-t6-p2b"><strong>Problema:</strong> "El fetch no llegó al catch, pero el sitio dejó de funcionar." <br/><strong>Solución:</strong> O <code class="font-mono text-sm">fetch</code> solo entra en catch cuando falla la conexión. Un status 404 o 500 se considera una respuesta válida para fetch. Por eso NECESITAS comprobar <code class="font-mono text-sm">r.ok</code> manualmente, como en el ejemplo anterior. Sin eso, intentas leer un JSON que no existe y el sitio falla.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-3-t6-p2b"><strong>Problema:</strong> "El fetch no llegó al catch, pero el sitio dejó de funcionar." <br/><strong>Solución:</strong> O <code class="font-mono text-sm">fetch</code> solo entra en catch cuando falla la conexión. Un status 404 o 500 se considera una respuesta válida para fetch. Por eso NECESITAS comprobar <code class="font-mono text-sm">r.ok</code> manualmente, como en el ejemplo anterior. Sin eso, intentas leer un JSON que no existe y el sitio falla.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
@@ -741,8 +741,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

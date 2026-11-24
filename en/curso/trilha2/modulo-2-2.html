@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Supabase: Your Database | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-2" data-inema-track="2" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e um banco de dados          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is a Database</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">
         One <strong class="text-blue-400">database</strong> is an organized place to store information your application needs to remember. When someone signs up on your site, that signup needs to be saved somewhere so it still exists tomorrow. That place is the database. It stores everything in <strong class="text-blue-400">tables</strong>, similar to spreadsheets, and responds quickly when you ask for information.
       </p>
 <!-- SVG: app -> Supabase (tabelas) -> resposta -->
@@ -279,7 +279,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: A Supercharged Spreadsheet
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-2-t1-p2">Imagine an Excel spreadsheet: rows, columns, each cell with some information. A database is that spreadsheet, except <strong>enhanced</strong>. The differences:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-2-t1-p2">Imagine an Excel spreadsheet: rows, columns, each cell with some information. A database is that spreadsheet, except <strong>enhanced</strong>. The differences:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>It lives in the <strong>cloud</strong>, not on your computer. It's always online.</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>Multiple applications</strong> consult the same spreadsheet at the same time without getting in each other’s way.</span></li>
@@ -291,24 +291,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> What Supabase is
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t1-p3">O <strong>Supabase</strong> is a free service that provides a database ready to use, without you needing to install anything. Under the hood, it uses <strong>PostgreSQL</strong>, one of the most respected databases in the world. But you don’t need to know that to get started: Supabase puts a nice visual interface on top, similar to a spreadsheet, and also automatically creates an API for your site to communicate with the database. It’s the fastest way for a beginner to get a real database up and running.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t1-p3">O <strong>Supabase</strong> is a free service that provides a database ready to use, without you needing to install anything. Under the hood, it uses <strong>PostgreSQL</strong>, one of the most respected databases in the world. But you don’t need to know that to get started: Supabase puts a nice visual interface on top, similar to a spreadsheet, and also automatically creates an API for your site to communicate with the database. It’s the fastest way for a beginner to get a real database up and running.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Criar projeto no Supabase          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Creating Your Supabase Project</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">
         Before creating tables, you need a <strong class="text-blue-400">project</strong> in Supabase. Think of the project as the "box" that will hold everything: the database, the files, the authentication. Everything in an app lives inside a project. Let's create yours step by step.
       </p>
 <!-- Timeline: passo a passo -->
@@ -360,7 +360,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> What you’ll see on the screen
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m2-2-t2-p2">When you open the project dashboard, notice the <strong class="text-blue-400">left sidebar</strong>. This is where you’ll work on the entire course:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m2-2-t2-p2">When you open the project dashboard, notice the <strong class="text-blue-400">left sidebar</strong>. This is where you’ll work on the entire course:</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">📊</span><span><strong>Table Editor:</strong> your “spreadsheet” for creating and viewing tables.</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">💻</span><span><strong>SQL Editor:</strong> where you write commands for the database.</span></li>
@@ -372,31 +372,31 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t2-p3"><strong>Problem:</strong> "I lost the database password (Database Password), and now I don’t know how to connect." <br/><strong>Solution:</strong> For most things in the course, you'll use API keys, not this password. But if you need it and have lost it, go to <strong>Settings &gt; Database</strong> and click "Reset database password" to generate a new one. Next time, save the password in a password manager as soon as you create the project.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t2-p3"><strong>Problem:</strong> "I lost the database password (Database Password), and now I don’t know how to connect." <br/><strong>Solution:</strong> For most things in the course, you'll use API keys, not this password. But if you need it and have lost it, go to <strong>Settings &gt; Database</strong> and click "Reset database password" to generate a new one. Next time, save the password in a password manager as soon as you create the project.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Tabelas, colunas e tipos           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Tables, Columns, and Types</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">
         Inside the database, the data lives in <strong class="text-blue-400">tables</strong>. Each table holds a type of thing: a table <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-blue-400">usuarios</code>, another <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-blue-400">tarefas</code>, another <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-blue-400">mensagens</code>. The <strong class="text-blue-400">columns</strong> are the details for each item, and each column has a <strong class="text-blue-400">type</strong> that specifies what content it accepts.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: Table = Sheet, Row = Record, Column = Field
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t3-p2">Think of a filing cabinet. The <strong>table</strong> is a drawer (“Users”). Each <strong>line</strong> is a person’s record. Each <strong>column</strong> is a field in the record: "Name," "Email," "Registration date." The <strong>type</strong> and the field rule: "Age" only accepts numbers, "Registered?" only accepts yes or no.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t3-p2">Think of a filing cabinet. The <strong>table</strong> is a drawer (“Users”). Each <strong>line</strong> is a person’s record. Each <strong>column</strong> is a field in the record: "Name," "Email," "Registration date." The <strong>type</strong> and the field rule: "Age" only accepts numbers, "Registered?" only accepts yes or no.</p>
 </div>
 <!-- Tipos de dados -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -425,7 +425,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
 <span class="mr-2">🔑</span> The primary key (Primary Key)
         </h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t3-p3">Every table has a special column, usually called <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono text-blue-400">id</code>, which is the <strong>primary key</strong>. It’s the identity number for each row: it never repeats and is never empty. That’s how the database knows that the row "Ana with id 1" is different from another "Ana with id 7". In Supabase, when you create a table, the column <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">id</code> already comes ready as a primary key that fills itself in automatically.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t3-p3">Every table has a special column, usually called <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono text-blue-400">id</code>, which is the <strong>primary key</strong>. It’s the identity number for each row: it never repeats and is never empty. That’s how the database knows that the row "Ana with id 1" is different from another "Ana with id 7". In Supabase, when you create a table, the column <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">id</code> already comes ready as a primary key that fills itself in automatically.</p>
 </div>
 <!-- Exemplo de tabela -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -458,21 +458,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Inserir e consultar dados          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Insert and Query Data</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">
         Table created, now comes the fun part: <strong class="text-blue-400">put data inside</strong> e <strong class="text-blue-400">ask for that information back</strong>. You can do this in Supabase in two ways: by clicking through the interface (the Table Editor) or by writing SQL commands. Let's look at both, starting with the easiest.
       </p>
 <!-- Pela interface -->
@@ -480,7 +480,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Through the interface: Table Editor
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m2-2-t4-p2">In Table Editor, it’s just like editing a spreadsheet:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m2-2-t4-p2">In Table Editor, it’s just like editing a spreadsheet:</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Click your table <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">tarefas</code> in the list on the left.</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Click <strong>"Insert" &gt; "Insert row"</strong> to add a new line.</span></li>
@@ -491,7 +491,7 @@
 <!-- SQL: insert -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Using SQL: <code class="text-blue-400 font-mono">insert</code> (insert data)</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-2-t4-p3">Node <strong>SQL Editor</strong>, you write a command to insert. It reads almost like English: "insert into the tarefas table, in the titulo and concluida columns, the values...".</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-2-t4-p3">Node <strong>SQL Editor</strong>, you write a command to insert. It reads almost like English: "insert into the tarefas table, in the titulo and concluida columns, the values...".</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-blue-400">insert into tarefas (titulo, concluida)</p>
 <p class="text-blue-400">values ('Buy bread', false);</p>
@@ -502,7 +502,7 @@
 <!-- SQL: select -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Using SQL: <code class="text-blue-400 font-mono">select</code> (query data)</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-2-t4-p4">O <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">select</code> and like asking, "show me the data." The <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">*</code> means “all columns.”</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-2-t4-p4">O <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">select</code> and like asking, "show me the data." The <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">*</code> means “all columns.”</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Get everything from the table</p>
 <p class="text-blue-400">select * from tarefas;</p>
@@ -519,44 +519,44 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: The <code class="font-mono">where</code> is your filter
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t4-p5">Most of the time, you don’t want ALL the data, just some of it. The word <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">where</code> is the filter: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">where concluida = false</code> brings back only the incomplete ones. Without <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">where</code>, you get everything. Always start by testing with <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">select</code> before making changes to the data for real.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t4-p5">Most of the time, you don’t want ALL the data, just some of it. The word <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">where</code> is the filter: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">where concluida = false</code> brings back only the incomplete ones. Without <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">where</code>, you get everything. Always start by testing with <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">select</code> before making changes to the data for real.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t4-p6"><strong>Problem:</strong> "I wrote the text without quotation marks and got a syntax error." <br/><strong>Solution:</strong> In SQL, every text value (<code class="font-mono text-sm">text</code>) goes between <strong>single quotes</strong>: <code class="font-mono text-sm text-red-400">'Comprar pao'</code>, don't <code class="font-mono text-sm">Comprar pao</code>. Numbers (<code class="font-mono text-sm">int</code>) and booleans (<code class="font-mono text-sm">true</code>/<code class="font-mono text-sm">false</code>) go without quotation marks. And don't forget the <code class="font-mono text-sm">;</code> at the end of the command.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t4-p6"><strong>Problem:</strong> "I wrote the text without quotation marks and got a syntax error." <br/><strong>Solution:</strong> In SQL, every text value (<code class="font-mono text-sm">text</code>) goes between <strong>single quotes</strong>: <code class="font-mono text-sm text-red-400">'Comprar pao'</code>, don't <code class="font-mono text-sm">Comprar pao</code>. Numbers (<code class="font-mono text-sm">int</code>) and booleans (<code class="font-mono text-sm">true</code>/<code class="font-mono text-sm">false</code>) go without quotation marks. And don't forget the <code class="font-mono text-sm">;</code> at the end of the command.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: A API automatica do Supabase       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">The Supabase Automatic API</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">
         Here’s where the magic happens. As soon as you create a table, Supabase <strong class="text-blue-400">creates an API on its own</strong> for your site to talk to the database. You don't need to program any server. Your site on Vercel calls this API and gets the data back. It's as if the database got a "phone" for your app to call.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Bank Got a Waiter
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t5-p2">Imagine the database as a restaurant kitchen. Your website doesn’t go into the kitchen (that would be dangerous). Instead, it talks to a <strong>waiter</strong>: the API. The website makes the request ("bring me the tasks"), the waiter goes to the kitchen, picks them up, and comes back with the dish. The API is that waiter: organized, secure, and always available.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t5-p2">Imagine the database as a restaurant kitchen. Your website doesn’t go into the kitchen (that would be dangerous). Instead, it talks to a <strong>waiter</strong>: the API. The website makes the request ("bring me the tasks"), the waiter goes to the kitchen, picks them up, and comes back with the dish. The API is that waiter: organized, secure, and always available.</p>
 </div>
 <!-- onde achar as chaves -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🔑</span> Where the URL and key (anon key) are
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m2-2-t5-p3">For your site to connect, it needs two things, which are in <strong>Settings &gt; API</strong>:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m2-2-t5-p3">For your site to connect, it needs two things, which are in <strong>Settings &gt; API</strong>:</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Project URL:</strong> your database address, something like <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">https://abc123.supabase.co</code></span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>anon key:</strong> the public key, which the site uses in the browser. It may appear in your front-end code.</span></li>
@@ -566,7 +566,7 @@
 <!-- Codigo JS client -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Using the Supabase JS client</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-2-t5-p4">The most common way to do this on a website is to use the library <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">supabase-js</code>. You connect once with the URL and anon key, then request the data in one line:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-2-t5-p4">The most common way to do this on a website is to use the library <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">supabase-js</code>. You connect once with the URL and anon key, then request the data in one line:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm overflow-x-auto">
 <p class="text-neutral-400">// 1. connect to your database</p>
 <p class="text-blue-400">const supabase = createClient(</p>
@@ -585,30 +585,30 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> You can also use it via plain REST
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t5-p5">If you don’t use the library, the same API responds with <strong>REST</strong> (HTTP). A call <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">GET</code> to <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">/rest/v1/tarefas</code> with the anon key in the header returns the same JSON. You’ll explore this further in module 2.3, about APIs. For now, it’s enough to know: table created = API ready, for free.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t5-p5">If you don’t use the library, the same API responds with <strong>REST</strong> (HTTP). A call <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">GET</code> to <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">/rest/v1/tarefas</code> with the anon key in the header returns the same JSON. You’ll explore this further in module 2.3, about APIs. For now, it’s enough to know: table created = API ready, for free.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Autenticacao basica                -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Basic Authentication and RLS</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">
         Almost every app needs <strong class="text-blue-400">login</strong>: a user creates an account, signs in with an email and password, and sees only their own data. Supabase already provides this in the <strong class="text-blue-400">Authentication</strong>. You don't need to store passwords (Supabase handles that securely) or build signup screens from scratch on the server.
       </p>
 <!-- sign up / sign in -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Sign up and sign in</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-2-t6-p2">With the JS client, creating an account and logging in are two simple calls:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-2-t6-p2">With the JS client, creating an account and logging in are two simple calls:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm overflow-x-auto">
 <p class="text-neutral-400">// create a new account (sign up)</p>
 <p class="text-blue-400">await supabase.auth.signUp({</p>
@@ -630,7 +630,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
 <span class="mr-2">🔒</span> RLS in one sentence
         </h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t6-p3"><strong>RLS</strong> (Row Level Security, "row-level security") is the rule that decides <strong>who can view and edit each row</strong> of the table. Without RLS, either everything is locked down, or anyone with the anon key can read it all. With RLS enabled, you write a rule like "each user can only see their own tasks." It’s the lock that makes the anon key safe in the browser.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t6-p3"><strong>RLS</strong> (Row Level Security, "row-level security") is the rule that decides <strong>who can view and edit each row</strong> of the table. Without RLS, either everything is locked down, or anyone with the anon key can read it all. With RLS enabled, you write a rule like "each user can only see their own tasks." It’s the lock that makes the anon key safe in the browser.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -654,12 +654,12 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-2-t6-p4"><strong>Problem:</strong> "I enabled RLS, and now my query comes back empty even though there’s data." <br/><strong>Solution:</strong> When you enable RLS, by default everything becomes <strong>blocked</strong> until you create a policy (rule) that allows it. Go to <strong>Authentication &gt; Policies</strong> and create a read policy. To test while you're learning, you can create a simple policy to "allow read access for logged-in users."</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-2-t6-p4"><strong>Problem:</strong> "I enabled RLS, and now my query comes back empty even though there’s data." <br/><strong>Solution:</strong> When you enable RLS, by default everything becomes <strong>blocked</strong> until you create a policy (rule) that allows it. Go to <strong>Authentication &gt; Policies</strong> and create a read policy. To test while you're learning, you can create a simple policy to "allow read access for logged-in users."</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -734,8 +734,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

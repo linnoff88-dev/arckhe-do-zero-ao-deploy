@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Firewall y protección | De cero al deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha3/modulo-3-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha3/modulo-3-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha3/modulo-3-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">De cero al deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-3" data-inema-track="3" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e firewall                   -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Qué es un firewall</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p1">
         Un firewall es un <strong class="text-purple-400">filtro de entrada y salida</strong> de tu servidor. Toda conexión que intenta llegar hasta él pasa primero por este filtro. El firewall verifica adónde quiere ir la conexión (a qué puerto) y decide: la deja pasar o la bloquea. Sin firewall, cualquier puerto abierto de tu servidor queda accesible para todo el mundo.
       </p>
 <!-- SVG: Trafego -> Firewall -> Servidor -->
@@ -292,7 +292,7 @@
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el portero del edificio
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-3-t1-p2">Imagina un edificio con un portero en la entrada. Todos los que quieren entrar se detienen en la recepción. El portero tiene una lista: quien está en la lista entra; quien no, se queda afuera, por más que insista. El firewall es ese portero de tu servidor.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-3-t1-p2">Imagina un edificio con un portero en la entrada. Todos los que quieren entrar se detienen en la recepción. El portero tiene una lista: quien está en la lista entra; quien no, se queda afuera, por más que insista. El firewall es ese portero de tu servidor.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Visitante en la lista (puerto 443):</strong> entra para ver el sitio</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Tú, el propietario (puerto 22):</strong> entra para administrar</span></li>
@@ -303,30 +303,30 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> De forma predeterminada, el ataque ya comenzó
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t1-p3">En cuanto pones un servidor en línea, los bots automáticos empiezan a escanear tus puertos en cuestión de minutos, buscando uno abierto para entrar. Esto es normal y ocurre con todos los servidores. El firewall es la primera y más importante línea de defensa contra este ruido constante.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t1-p3">En cuanto pones un servidor en línea, los bots automáticos empiezan a escanear tus puertos en cuestión de minutos, buscando uno abierto para entrar. Esto es normal y ocurre con todos los servidores. El firewall es la primera y más importante línea de defensa contra este ruido constante.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: UFW permitir/negar portas          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">UFW: Permitir y bloquear puertos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p1">
         En Linux, la forma más sencilla de configurar un firewall es <strong class="text-purple-400">UFW</strong> (Uncomplicated Firewall, o «firewall sencillo»). Es una capa fácil de usar sobre el firewall del sistema. Con comandos cortos y en inglés claro, indicas qué puertos abrir y cuáles cerrar.
       </p>
 <!-- Comandos basicos -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-purple-400 font-mono">ufw allow</code> e <code class="text-purple-400 font-mono">ufw deny</code></h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-3-t2-p2">Los comandos son casi frases: "ufw allow 22" = "firewall, permite el puerto 22".</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t2-p2">Los comandos son casi frases: "ufw allow 22" = "firewall, permite el puerto 22".</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Permitir un puerto (dejar pasar)</p>
 <p class="text-purple-400">$ sudo ufw allow 22</p>
@@ -342,7 +342,7 @@
 <!-- Ligar e checar status -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-purple-400 font-mono">ufw enable</code> e <code class="text-purple-400 font-mono">ufw status</code></h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-3-t2-p3">Definir las reglas no basta: necesitas activar el firewall. Y siempre verificar el estado para ver qué está vigente.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t2-p3">Definir las reglas no basta: necesitas activar el firewall. Y siempre verificar el estado para ver qué está vigente.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Activar el firewall</p>
 <p class="text-purple-400">$ sudo ufw enable</p>
@@ -365,7 +365,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t2-p4"><strong>Problema:</strong> Ejecuté <code class="font-mono text-sm text-red-400">sudo ufw enable</code> y me desconectaron del servidor para siempre. <br/><strong>Solución:</strong> Esto ocurre cuando activas el firewall SIN haber permitido antes el puerto 22 (SSH). Como el firewall bloquea todo lo que no se haya permitido, corta tu propia conexión. <strong>Siempre ejecuta <code class="font-mono text-sm text-red-400">sudo ufw allow 22</code> ANTES de <code class="font-mono text-sm text-red-400">enable</code>.</strong> Si ya te quedaste fuera, usa la consola web de tu proveedor (VPS) para entrar y abrir el puerto.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t2-p4"><strong>Problema:</strong> Ejecuté <code class="font-mono text-sm text-red-400">sudo ufw enable</code> y me desconectaron del servidor para siempre. <br/><strong>Solución:</strong> Esto ocurre cuando activas el firewall SIN haber permitido antes el puerto 22 (SSH). Como el firewall bloquea todo lo que no se haya permitido, corta tu propia conexión. <strong>Siempre ejecuta <code class="font-mono text-sm text-red-400">sudo ufw allow 22</code> ANTES de <code class="font-mono text-sm text-red-400">enable</code>.</strong> Si ya te quedaste fuera, usa la consola web de tu proveedor (VPS) para entrar y abrir el puerto.</p>
 </div>
 <!-- Grid Fazer/Evitar #1 -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -387,21 +387,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Portas essenciais 22, 80, 443      -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Puertos esenciales: 22, 80 y 443</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p1">
         Un puerto es como una <strong class="text-purple-400">puerto numerado de un edificio</strong>: cada servicio vive detrás de un puerto específico. Para un servidor web simple, solo necesitas tres puertos abiertos. Saber para qué sirve cada uno evita abrir demasiados puertos (peligroso) o muy pocos (sitio fuera de línea).
       </p>
 <!-- Tabela visual das 3 portas -->
@@ -442,7 +442,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-3-t3-p2">Después de habilitar y activar, el <code class="font-mono">ufw status numbered</code> muestra la lista numerada de tus reglas. Cada línea es un puerto habilitado:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-3-t3-p2">Después de habilitar y activar, el <code class="font-mono">ufw status numbered</code> muestra la lista numerada de tus reglas. Cada línea es un puerto habilitado:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-purple-400">$ sudo ufw status numbered</p>
 <p class="text-neutral-300">Estado: activo</p>
@@ -453,37 +453,37 @@
 <p class="text-neutral-300">[ 2] 80             ALLOW IN    Anywhere</p>
 <p class="text-neutral-300">[ 3] 443            ALLOW IN    Anywhere</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m3-3-t3-p3">Los números entre corchetes sirven para eliminar una regla después: <code class="font-mono">sudo ufw delete 2</code> borra la regla número 2.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m3-3-t3-p3">Los números entre corchetes sirven para eliminar una regla después: <code class="font-mono">sudo ufw delete 2</code> borra la regla número 2.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: no abras puertos «por si acaso»
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t3-p4">Cada puerto abierto es una puerta más que un intruso puede probar. Si no sabes para qué sirve un puerto, NO lo abras. Las bases de datos (3306, 5432), por ejemplo, deben permanecer cerradas a Internet y ser accesibles solo desde el propio servidor.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t3-p4">Cada puerto abierto es una puerta más que un intruso puede probar. Si no sabes para qué sirve un puerto, NO lo abras. Las bases de datos (3306, 5432), por ejemplo, deben permanecer cerradas a Internet y ser accesibles solo desde el propio servidor.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Fail2ban                           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Fail2ban: Bloqueo de intentos de intrusión</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p1">
         El firewall abre el puerto 22 para que administres, pero también queda visible para los intrusos que intentan adivinar tu contraseña miles de veces. El <strong class="text-purple-400">Fail2ban</strong> resuelve eso: observa los intentos fallidos y, después de varios seguidos, <strong class="text-purple-400">bloquea la IP del atacante</strong> por un tiempo.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el guardia que memoriza rostros
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t4-p2">Imagina a un guardia en la puerta de una discoteca. Si la misma persona intenta entrar con una identificación falsa cinco veces seguidas, le anota la cara y le prohíbe acercarse durante una hora. Fail2ban hace eso con las IP: si te equivocas demasiadas veces al ingresar la contraseña, quedas bloqueado temporalmente.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t4-p2">Imagina a un guardia en la puerta de una discoteca. Si la misma persona intenta entrar con una identificación falsa cinco veces seguidas, le anota la cara y le prohíbe acercarse durante una hora. Fail2ban hace eso con las IP: si te equivocas demasiadas veces al ingresar la contraseña, quedas bloqueado temporalmente.</p>
 </div>
 <!-- Instalacao e timeline -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -536,7 +536,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Dónde se ajustan los límites
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-3-t4-p3">La configuración está en el archivo <code class="font-mono">/etc/fail2ban/jail.local</code>. Los tres ajustes más comunes:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-3-t4-p3">La configuración está en el archivo <code class="font-mono">/etc/fail2ban/jail.local</code>. Los tres ajustes más comunes:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># cuánto tiempo queda bloqueada la IP (10 min)</p>
 <p class="text-purple-400">bantime = 10m</p>
@@ -550,31 +550,31 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t4-p4"><strong>Problema:</strong> "Me equivoqué con mi propia contraseña varias veces y ahora me bloquearon el acceso a mi servidor." <br/><strong>Solución:</strong> Fail2ban no te distingue de un intruso. Si eso sucede, accede por la consola web del proveedor (VPS) y ejecuta <code class="font-mono text-sm text-red-400">sudo fail2ban-client unban SEU_IP</code>. Para evitarlo, usa claves SSH (módulo 3.2) en vez de una contraseña: así nunca te equivocas.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t4-p4"><strong>Problema:</strong> "Me equivoqué con mi propia contraseña varias veces y ahora me bloquearon el acceso a mi servidor." <br/><strong>Solución:</strong> Fail2ban no te distingue de un intruso. Si eso sucede, accede por la consola web del proveedor (VPS) y ejecuta <code class="font-mono text-sm text-red-400">sudo fail2ban-client unban SEU_IP</code>. Para evitarlo, usa claves SSH (módulo 3.2) en vez de una contraseña: así nunca te equivocas.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: SSL com Let's Encrypt              -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Certificado SSL con Let's Encrypt</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p1">
         El candado verde del navegador (HTTPS) significa que la conexión entre el visitante y tu sitio <strong class="text-purple-400">encriptada</strong>: nadie en el camino puede leer los datos. Para tener ese candado, necesitas un certificado SSL. El <strong class="text-purple-400">Let's Encrypt</strong> emite estos certificados gratis, y <strong class="text-purple-400">certbot</strong> hace todo el trabajo por ti.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el sobre sellado
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t5-p2">HTTP es como una postal: cualquier cartero en el camino puede leer lo que está escrito. HTTPS es una carta dentro de un sobre sellado: solo el destinatario puede abrirlo. El certificado SSL es lo que garantiza ese sello, y el candado verde es la prueba de que el sello está intacto.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t5-p2">HTTP es como una postal: cualquier cartero en el camino puede leer lo que está escrito. HTTPS es una carta dentro de un sobre sellado: solo el destinatario puede abrirlo. El certificado SSL es lo que garantiza ese sello, y el candado verde es la prueba de que el sello está intacto.</p>
 </div>
 <!-- certbot passos -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -596,7 +596,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> El certificado vence en 90 días (y se renueva automáticamente)
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-3-t5-p3">Los certificados de Let's Encrypt son válidos por 90 días. Pero certbot ya programa la renovación automática. Puedes probar si la renovación funciona sin esperar:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-3-t5-p3">Los certificados de Let's Encrypt son válidos por 90 días. Pero certbot ya programa la renovación automática. Puedes probar si la renovación funciona sin esperar:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-purple-400">$ sudo certbot renew --dry-run</p>
 <p class="text-neutral-300">Processing /etc/letsencrypt/renewal/meusite.com.conf</p>
@@ -607,24 +607,24 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t5-p4"><strong>Problema:</strong> Certbot falla con "Could not bind to port 80" o "connection refused". <br/><strong>Solución:</strong> Let's Encrypt necesita acceder a tu servidor por los puertos 80 y 443 para validar que el dominio es tuyo. Confirma que <code class="font-mono text-sm text-red-400">sudo ufw allow 80</code> e <code class="font-mono text-sm text-red-400">sudo ufw allow 443</code> ya se ejecutaron y el dominio apunta (DNS) a la IP del servidor.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t5-p4"><strong>Problema:</strong> Certbot falla con "Could not bind to port 80" o "connection refused". <br/><strong>Solución:</strong> Let's Encrypt necesita acceder a tu servidor por los puertos 80 y 443 para validar que el dominio es tuyo. Confirma que <code class="font-mono text-sm text-red-400">sudo ufw allow 80</code> e <code class="font-mono text-sm text-red-400">sudo ufw allow 443</code> ya se ejecutaron y el dominio apunta (DNS) a la IP del servidor.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Checklist de seguranca             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-3#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-3#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Lista de verificación de seguridad del servidor</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p1">
         En conjunto: un servidor bien protegido sigue algunos pasos básicos que cubren el 90% de los ataques automáticos. Usa esta lista de verificación <strong class="text-purple-400">cada vez que inicies un servidor nuevo</strong>. Son pocos comandos y hacen una gran diferencia.
       </p>
 <!-- Timeline / checklist de passos -->
@@ -693,12 +693,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> Tu servidor ahora tiene portero
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-3-t6-p2">Con firewall, Fail2ban y HTTPS, ya estás por delante de la mayoría de los servidores en internet. La seguridad no es un único botón: es la suma de varias capas. En el próximo módulo aprenderás a administrar <strong class="text-purple-400">tokens y accesos</strong> de forma segura, para que tus claves y secretos nunca se filtren.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-3-t6-p2">Con firewall, Fail2ban y HTTPS, ya estás por delante de la mayoría de los servidores en internet. La seguridad no es un único botón: es la suma de varias capas. En el próximo módulo aprenderás a administrar <strong class="text-purple-400">tokens y accesos</strong> de forma segura, para que tus claves y secretos nunca se filtren.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
@@ -773,8 +773,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

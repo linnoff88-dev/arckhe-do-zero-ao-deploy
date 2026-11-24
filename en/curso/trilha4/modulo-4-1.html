@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Docker for Beginners | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="4-1" data-inema-track="4" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e um container               -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is a Container</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t1-p1">
         One <strong class="text-amber-400">container</strong> is a sealed box that carries your program together with everything it needs to run: the code, libraries, the right language version, even a small part of the operating system. You send this box to any computer, and it runs exactly the same. No “installing dependencies,” no “configuring the environment,” no surprises.
       </p>
 <!-- SVG: Imagem -> Containers rodando -->
@@ -289,7 +289,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Fully Packed Suitcase
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-1-t1-p2">Imagine you’re traveling and don’t trust yourself to find anything at your destination. So you pack a suitcase with EVERYTHING: clothes, a toothbrush, a pillow, even a power adapter. Wherever you arrive, you open the suitcase and have exactly the same comforts as at home. A container is that suitcase for your program.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-1-t1-p2">Imagine you’re traveling and don’t trust yourself to find anything at your destination. So you pack a suitcase with EVERYTHING: clothes, a toothbrush, a pillow, even a power adapter. Wherever you arrive, you open the suitcase and have exactly the same comforts as at home. A container is that suitcase for your program.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>The suitcase:</strong> the container (the closed box)</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>What goes inside:</strong> your app, the libraries, the right version of everything</span></li>
@@ -301,24 +301,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> A container is not a virtual machine
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t1-p3">You might think of it as a virtual machine (VM), but it’s much lighter. A VM loads an entire operating system from scratch (takes up gigabytes and takes minutes to start). A container shares the computer’s operating system and packages only what your app needs. That’s why it starts in <strong>seconds</strong> and you can run dozens of them on the same computer without slowing it down.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t1-p3">You might think of it as a virtual machine (VM), but it’s much lighter. A VM loads an entire operating system from scratch (takes up gigabytes and takes minutes to start). A container shares the computer’s operating system and packages only what your app needs. That’s why it starts in <strong>seconds</strong> and you can run dozens of them on the same computer without slowing it down.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Instalar o Docker                  -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Installing Docker</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t2-p1">
         Before running any container, you need to install Docker. On <strong class="text-amber-400">Windows and Mac</strong> you install Docker Desktop (a program with a window). In <strong class="text-amber-400">Linux</strong>, you install Docker Engine directly from the terminal. We’ll go through each operating system.
       </p>
 <!-- Timeline: instalacao por OS -->
@@ -384,36 +384,36 @@
 <p class="text-neutral-300">Server Version: 27.3.1</p>
 <p class="text-neutral-300">Containers: 0    Images: 0</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m4-1-t2-p2">If the version appears, Docker is installed and ready. You can skip to the next topic and run your first container.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m4-1-t2-p2">If the version appears, Docker is installed and ready. You can skip to the next topic and run your first container.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t2-p3"><strong>Problem:</strong> runs <code class="font-mono text-sm text-red-400">docker info</code> and you see "Cannot connect to the Docker daemon". <br/><strong>Solution:</strong> Docker is installed, but the engine (daemon) isn’t running. On Windows/Mac, open Docker Desktop and wait for the icon to turn green. On Linux, run <code class="font-mono text-sm">sudo systemctl start docker</code>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t2-p3"><strong>Problem:</strong> runs <code class="font-mono text-sm text-red-400">docker info</code> and you see "Cannot connect to the Docker daemon". <br/><strong>Solution:</strong> Docker is installed, but the engine (daemon) isn’t running. On Windows/Mac, open Docker Desktop and wait for the icon to turn green. On Linux, run <code class="font-mono text-sm">sudo systemctl start docker</code>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: docker run                         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">docker run: Your First Container</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t3-p1">
         The command <code class="text-amber-400 font-mono">docker run</code> is the heart of Docker. It does everything at once: downloads the image (if it isn’t there), creates a container from it, and starts it. We’ll go from Docker’s "hello world" to running a real server.
       </p>
 <!-- hello-world -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-amber-400 font-mono">docker run hello-world</code> - The test</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-1-t3-p2">This command downloads a tiny image, runs it, and prints a message. It’s the official way to confirm that everything works.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-1-t3-p2">This command downloads a tiny image, runs it, and prints a message. It’s the official way to confirm that everything works.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-amber-400">$ docker run hello-world</p>
 <p class="text-neutral-400">Unable to find image 'hello-world:latest' locally</p>
@@ -426,7 +426,7 @@
 <!-- run -p -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-amber-400 font-mono">docker run -p</code> - Opening the door</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-1-t3-p3">The container is closed off. To access a site inside it from your browser, you connect one of your ports to one of its ports with <code class="font-mono text-amber-400">-p porta-sua:porta-do-container</code>.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-1-t3-p3">The container is closed off. To access a site inside it from your browser, you connect one of your ports to one of its ports with <code class="font-mono text-amber-400">-p porta-sua:porta-do-container</code>.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Run nginx (web server) on port 8080</p>
 <p class="text-amber-400">$ docker run -p 8080:80 nginx</p>
@@ -441,7 +441,7 @@
 <!-- docker ps -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-amber-400 font-mono">docker ps</code> - What's running</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-1-t3-p4">Lists the containers running now. With <code class="font-mono text-amber-400">-a</code> also shows the ones that have already stopped.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-1-t3-p4">Lists the containers running now. With <code class="font-mono text-amber-400">-a</code> also shows the ones that have already stopped.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-amber-400">$ docker ps</p>
 <p class="text-neutral-300">CONTAINER ID   IMAGE   STATUS         PORTS</p>
@@ -456,7 +456,7 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: you don’t need to memorize the entire ID
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t3-p5">The container ID is a long code, but you only need to type the <strong class="text-primary">first characters</strong> (usually 3 or 4 are enough). Instead of <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker stop a1b2c3d4e5f6</code>, just <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker stop a1b2</code>. Docker understands.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t3-p5">The container ID is a long code, but you only need to type the <strong class="text-primary">first characters</strong> (usually 3 or 4 are enough). Instead of <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker stop a1b2c3d4e5f6</code>, just <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker stop a1b2</code>. Docker understands.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
@@ -477,28 +477,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Imagens vs containers              -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Images vs. Containers</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t4-p1">
         This is the number one source of confusion for beginners. The rule is simple: the <strong class="text-amber-400">image and the template</strong> (stopped, saved on disk) and the <strong class="text-amber-400">container and the running instance</strong> (running, active). From a single image, you can create as many containers as you want.
       </p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Recipe and the Cake
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-1-t4-p2">A <strong>image</strong> and the recipe on paper: it only describes; you can't eat it. The <strong>container</strong> is the cake actually baked and ready on the table. With one recipe, you can bake as many cakes as you want, all the same. Once you’ve eaten one, make another with the same recipe.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-1-t4-p2">A <strong>image</strong> and the recipe on paper: it only describes; you can't eat it. The <strong>container</strong> is the cake actually baked and ready on the table. With one recipe, you can bake as many cakes as you want, all the same. Once you’ve eaten one, make another with the same recipe.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Image (recipe):</strong> file sitting on disk; it doesn't use memory</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Container (cake):</strong> running process that uses CPU and memory</span></li>
@@ -538,7 +538,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t4-p3"><strong>Problem:</strong> try <code class="font-mono text-sm text-red-400">docker rmi nginx</code> and you see "image is being used by running container". <br/><strong>Solution:</strong> you can't remove the recipe while there's a cake on the table. Stop and remove the containers that use the image first (<code class="font-mono text-sm">docker stop</code> + <code class="font-mono text-sm">docker rm</code>), then delete the image.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t4-p3"><strong>Problem:</strong> try <code class="font-mono text-sm text-red-400">docker rmi nginx</code> and you see "image is being used by running container". <br/><strong>Solution:</strong> you can't remove the recipe while there's a cake on the table. Stop and remove the containers that use the image first (<code class="font-mono text-sm">docker stop</code> + <code class="font-mono text-sm">docker rm</code>), then delete the image.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center">
@@ -563,21 +563,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Dockerfile                         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Dockerfile: The Container Recipe</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t5-p1">
         So far, you’ve used ready-made images (nginx, hello-world). But what about YOUR program? To package your code into an image, you write a <code class="text-amber-400 font-mono">Dockerfile</code>: a text file with the instructions, line by line, for how to build the image.
       </p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
@@ -601,11 +601,11 @@
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h4 class="font-semibold text-white mb-2"><code class="text-amber-400 font-mono">FROM</code> - where to start</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m4-1-t5-p2">Every recipe starts from a ready-made base image (Node, Python, Ubuntu...). You don’t build everything from scratch; you start with something that already exists.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m4-1-t5-p2">Every recipe starts from a ready-made base image (Node, Python, Ubuntu...). You don’t build everything from scratch; you start with something that already exists.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h4 class="font-semibold text-white mb-2"><code class="text-amber-400 font-mono">COPY</code> - bring your code in</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m4-1-t5-p3">Copies files from your computer into the image. The <code class="font-mono">COPY . .</code> takes the entire current folder to the container's working directory.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m4-1-t5-p3">Copies files from your computer into the image. The <code class="font-mono">COPY . .</code> takes the entire current folder to the container's working directory.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h4 class="font-semibold text-white mb-2"><code class="text-amber-400 font-mono">RUN</code> - run during setup</h4>
@@ -620,24 +620,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: RUN x CMD
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t5-p4">The most common confusion: <strong class="text-primary">RUN</strong> happens when you <em>builds</em> the image (once, then freeze it in the template). <strong class="text-primary">CMD</strong> happens when you <em>runs</em> the container (every time it starts). Think: RUN = packing the suitcase; CMD = what you do when you arrive at your destination.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t5-p4">The most common confusion: <strong class="text-primary">RUN</strong> happens when you <em>builds</em> the image (once, then freeze it in the template). <strong class="text-primary">CMD</strong> happens when you <em>runs</em> the container (every time it starts). Think: RUN = packing the suitcase; CMD = what you do when you arrive at your destination.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Build e Push                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Build and Push: From Dockerfile to the World</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t6-p1">
         You have the Dockerfile (the recipe). Now comes the final cycle: <strong class="text-amber-400">build</strong> turns the recipe into an image, <strong class="text-amber-400">run</strong> starts a container from it, and <strong class="text-amber-400">push</strong> pushes the image to a cloud registry so any server can download and run it.
       </p>
 <!-- Timeline: build -> tag -> push -->
@@ -727,12 +727,12 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center">
 <span class="mr-2">🏆</span> Congratulations!
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-1-t6-p2">You now understand the entire Docker cycle: image, container, Dockerfile, build, and push. This means your program runs the same on your PC and on any server in the world. In the next module, you’ll learn to orchestrate multiple containers at once with <strong class="text-amber-400">Docker Compose</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-1-t6-p2">You now understand the entire Docker cycle: image, container, Dockerfile, build, and push. This means your program runs the same on your PC and on any server in the world. In the next module, you’ll learn to orchestrate multiple containers at once with <strong class="text-amber-400">Docker Compose</strong>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -807,8 +807,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

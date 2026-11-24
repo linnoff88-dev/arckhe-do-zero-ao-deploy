@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Cron: Automated Tasks | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="4-4" data-inema-track="4" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="4-4" data-ARCKHÉ-track="4" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e cron                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is Cron</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t1-p1">
         O <strong class="text-amber-400">cron</strong> is a program that comes preinstalled on every Linux server. Its job is simple: watch the clock and, at the right time, run the commands you scheduled. You write the task once, and it repeats on its own forever, without you needing to open the terminal again.
       </p>
 <!-- SVG: Linha do tempo com disparos agendados -->
@@ -281,7 +281,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Programmable Alarm Clock
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-4-t1-p2">Think of cron as your phone's alarm clock, only much more powerful. On an alarm clock, you set a time and an action: "7 a.m., play the music." In cron, you set a time and a command: "3 a.m., run the backup."</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-4-t1-p2">Think of cron as your phone's alarm clock, only much more powerful. On an alarm clock, you set a time and an action: "7 a.m., play the music." In cron, you set a time and a command: "3 a.m., run the backup."</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span>The alarm goes off <strong>every day</strong> at the same time, even if you’re not watching.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span>Cron <strong>run the command</strong> every day at the scheduled time, even if no one is logged in to the server.</span></li>
@@ -292,24 +292,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Why cron is so widely used
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-4-t1-p3">Every task that needs <strong>if it repeats over time</strong> and a candidate to become a cron job: database backup, temporary file cleanup, certificate renewal, report delivery, checking which sites are online. Instead of remembering to do this manually (and forgetting half the time), cron does it on autopilot. Each scheduled task is called a <strong class="text-amber-400">cron job</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-4-t1-p3">Every task that needs <strong>if it repeats over time</strong> and a candidate to become a cron job: database backup, temporary file cleanup, certificate renewal, report delivery, checking which sites are online. Instead of remembering to do this manually (and forgetting half the time), cron does it on autopilot. Each scheduled task is called a <strong class="text-amber-400">cron job</strong>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Sintaxe do crontab                 -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Crontab Syntax: The 5 Fields</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t2-p1">
         Each scheduled task line has <strong class="text-amber-400">5 time fields</strong> followed by the command. The 5 fields answer, from left to right: at what minute, at what hour, on what day of the month, in what month, and on what day of the week. After them comes the command to run.
       </p>
 <!-- SVG: os 5 campos do crontab -->
@@ -361,7 +361,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">The golden rule</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-4-t2-p2">The asterisk <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">*</code> means “any value.” The task only runs when <strong>all</strong> the fields match the current clock.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-4-t2-p2">The asterisk <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">*</code> means “any value.” The task only runs when <strong>all</strong> the fields match the current clock.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># minute hour day month weekday command</p>
 <p class="text-amber-400">  *      *    *   *   *           command</p>
@@ -384,24 +384,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: use crontab.guru
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-4-t2-p3">If you're unsure what a line does, paste it into the site <strong>crontab.guru</strong>. It translates the expression into plain English ("every 5 minutes", "every Sunday at midnight"). It’s the fastest way to check that you entered the right schedule before saving.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-4-t2-p3">If you're unsure what a line does, paste it into the site <strong>crontab.guru</strong>. It translates the expression into plain English ("every 5 minutes", "every Sunday at midnight"). It’s the fastest way to check that you entered the right schedule before saving.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: crontab -e                         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">crontab -e: Adding Tasks</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t3-p1">
         To view and edit your user's scheduled tasks, use the command <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">crontab</code>. It opens a special file where each line is a scheduled task. You don’t edit this file directly: let the command <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">crontab -e</code> open the editor for you.
       </p>
 <!-- Timeline de passos -->
@@ -465,30 +465,30 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-4-t3-p2"><strong>Problem:</strong> "My script runs in the terminal, but cron doesn’t execute anything." <br/><strong>Solution:</strong> Almost always, it’s a path issue. Cron runs with an almost empty environment, without your PATH. Always use <strong>full paths</strong> (e.g.: <code class="font-mono text-sm text-red-400">/usr/bin/python3 /home/usuario/script.py</code> instead of just <code class="font-mono text-sm text-red-400">python3 script.py</code>) and grant execute permission with <code class="font-mono text-sm text-red-400">chmod +x backup.sh</code>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-4-t3-p2"><strong>Problem:</strong> "My script runs in the terminal, but cron doesn’t execute anything." <br/><strong>Solution:</strong> Almost always, it’s a path issue. Cron runs with an almost empty environment, without your PATH. Always use <strong>full paths</strong> (e.g.: <code class="font-mono text-sm text-red-400">/usr/bin/python3 /home/usuario/script.py</code> instead of just <code class="font-mono text-sm text-red-400">python3 script.py</code>) and grant execute permission with <code class="font-mono text-sm text-red-400">chmod +x backup.sh</code>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Exemplos praticos                  -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Practical Everyday Examples</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t4-p1">
         Theory only matters when it turns into practice. Here are three tasks that practically every server ends up needing: a <strong class="text-amber-400">daily backup</strong>, a <strong class="text-amber-400">log cleanup</strong> old ones and one <strong class="text-amber-400">weekly report</strong>. Copy it, adapt the paths, and use it.
       </p>
 <!-- Backup diario -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">💾 Daily database backup</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-4-t4-p2">Every day at 02h00, compacts the database and saves it with the date in the filename.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-4-t4-p2">Every day at 02h00, compacts the database and saves it with the date in the filename.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># run crontab -e and add:</p>
 <p class="text-amber-400">0 2 * * * pg_dump app | gzip &gt; /backups/app-$(date +\%F).sql.gz</p>
@@ -501,7 +501,7 @@
 <!-- Limpeza de logs -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">🧹 Cleaning Up Old Logs</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-4-t4-p3">Every Sunday at midnight, delete log files older than 30 days.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-4-t4-p3">Every Sunday at midnight, delete log files older than 30 days.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Sunday at 04:00 (day of the week = 0)</p>
 <p class="text-amber-400">0 4 * * 0 find /var/log/app -name "*.log" -mtime +30 -delete</p>
@@ -513,7 +513,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">📊</span> Weekly email report
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-4-t4-p4">Every Monday at 08h00, run a script that builds the weekly report and sends it.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-4-t4-p4">Every Monday at 08h00, run a script that builds the weekly report and sends it.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Monday (day of the week = 1) at 08:00</p>
 <p class="text-amber-400">0 8 * * 1 /usr/bin/python3 /home/usuario/relatorio.py</p>
@@ -538,21 +538,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Logs de cron                        -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Logs: How to Tell Whether Cron Ran</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t5-p1">
         Cron is silent: it runs in the background and doesn’t show anything on your screen. That’s why the most common question is <strong class="text-amber-400">"did it run?"</strong>. The answer comes from the logs. The system records every time a cron job runs, and you can redirect your command's output to its own file.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -566,11 +566,11 @@
 <p class="text-neutral-400 mt-3"># On many systems, also:</p>
 <p class="text-amber-400">$ journalctl -u cron --since today</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m4-4-t5-p2">These lines prove that the cron <strong class="text-blue-400">triggered</strong> the command. But they don’t show what your command printed or whether it failed. To see that, redirect the output.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m4-4-t5-p2">These lines prove that the cron <strong class="text-blue-400">triggered</strong> the command. But they don’t show what your command printed or whether it failed. To see that, redirect the output.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Redirect the output to a file</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-4-t5-p3">Add <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">&gt;&gt; arquivo.log 2&gt;&amp;1</code> at the end of the line. That way, both normal output and errors go to the file.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-4-t5-p3">Add <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">&gt;&gt; arquivo.log 2&gt;&amp;1</code> at the end of the line. That way, both normal output and errors go to the file.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Save output and errors to backup.log</p>
 <p class="text-amber-400">0 2 * * * /home/usuario/backup.sh &gt;&gt; /home/usuario/backup.log 2&gt;&amp;1</p>
@@ -591,29 +591,29 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: cron can email you
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-4-t5-p4">If a cron job prints something and you <strong>no</strong> redirects the output; cron tries to email this output to the task owner (variable <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">MAILTO</code>). On servers without email configured, this only creates noise. That's why the usual practice is to always redirect output to a log file and read it from there.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-4-t5-p4">If a cron job prints something and you <strong>no</strong> redirects the output; cron tries to email this output to the task owner (variable <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">MAILTO</code>). On servers without email configured, this only creates noise. That's why the usual practice is to always redirect output to a log file and read it from there.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: systemd timers                      -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-4#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-4#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Alternative: systemd timers</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t6-p1">
         Cron is great and simple, but there’s a more modern sibling: <strong class="text-amber-400">systemd timers</strong>. In module 4.3, you saw systemd managing services. It can also schedule tasks. A timer starts a service at the right time, much like cron, but with more features.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">What a timer looks like</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-4-t6-p2">There are two files: one <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.service</code> (what to run) and a <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.timer</code> (when it runs).</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-4-t6-p2">There are two files: one <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.service</code> (what to run) and a <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.timer</code> (when it runs).</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># backup.timer</p>
 <p class="text-neutral-300">[Timer]</p>
@@ -650,12 +650,12 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center">
 <span class="mr-2">🧠</span> Analogy: Two Alarm Clocks
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-4-t6-p3">Cron is the reliable, straightforward analog bedside alarm clock: you turn the dial, and that’s it. A systemd timer is like a phone alarm app: a smart alarm that catches up on missed runs and keeps a history of when it went off. Both wake you up. Start with cron; when you need the extra features, switch to the timer.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-4-t6-p3">Cron is the reliable, straightforward analog bedside alarm clock: you turn the dial, and that’s it. A systemd timer is like a phone alarm app: a smart alarm that catches up on missed runs and keeps a history of when it went off. Both wake you up. Start with cron; when you need the extra features, switch to the timer.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -730,8 +730,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

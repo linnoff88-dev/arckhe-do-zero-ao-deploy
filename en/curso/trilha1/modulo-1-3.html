@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>GitHub: Your Home in the Cloud | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-3" data-inema-track="1" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-3" data-ARCKHÉ-track="1" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: Criar conta no GitHub              -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Create a GitHub Account</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p1">
         O <strong class="text-emerald-400">GitHub</strong> is a website where you can store your code online for free. Before you upload anything, you need an account. It’s quick: it’s the same process as creating an account on any website, but with one important detail that many people get confused about at first: <strong class="text-emerald-400">git and GitHub are not the same thing</strong>.
       </p>
 <!-- SVG: Fluxo local -> push -> GitHub -> Pages -->
@@ -282,7 +282,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: Git Is the Photo App, GitHub Is the Cloud
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-3-t1-p2">Think of the <strong>git</strong> like the photo app on your phone: it organizes things, saves versions, and everything stays on your machine. The <strong>GitHub</strong> and the cloud (like Google Photos): you upload a copy to the internet, where it stays safe even if your phone breaks, and other people can see it.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-3-t1-p2">Think of the <strong>git</strong> like the photo app on your phone: it organizes things, saves versions, and everything stays on your machine. The <strong>GitHub</strong> and the cloud (like Google Photos): you upload a copy to the internet, where it stays safe even if your phone breaks, and other people can see it.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>git</strong> = a program on your computer that controls versions (offline, local)</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>GitHub</strong> = a website where you store and show your code (online, cloud)</span></li>
@@ -293,31 +293,31 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: choose your username carefully
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t1-p3">Your username is almost like a professional business card. Choose something simple and professional (e.g., <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">joaosilva</code>) instead of nicknames. It becomes part of your GitHub Pages site URLs, so choose something you'd put on a resume.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t1-p3">Your username is almost like a professional business card. Choose something simple and professional (e.g., <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">joaosilva</code>) instead of nicknames. It becomes part of your GitHub Pages site URLs, so choose something you'd put on a resume.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Tokens de acesso (PAT)             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Access Tokens (PAT)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p1">
         Here’s a surprise: <strong class="text-emerald-400">your GitHub password no longer works for sending code from the terminal</strong>. For security, GitHub requires a <strong class="text-emerald-400">token</strong> (Personal Access Token, or PAT). It's like a disposable password with specific permissions, just for the terminal.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: A Token Is a Hotel Key
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t2-p2">Your password is the master key that opens everything. A token is like a hotel room key card: it opens only what it needs to, expires on its own, and if you lose it, you can simply revoke it and generate another one without changing the entire lock. That’s why GitHub prefers that you use a token in the terminal, not your password.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t2-p2">Your password is the master key that opens everything. A token is like a hotel room key card: it opens only what it needs to, expires on its own, and if you lose it, you can simply revoke it and generate another one without changing the entire lock. That’s why GitHub prefers that you use a token in the terminal, not your password.</p>
 </div>
 <!-- Passos para criar PAT -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -342,7 +342,7 @@
 <p class="text-neutral-300">Username: seunome</p>
 <p class="text-neutral-300">Password: <span class="text-blue-400">(paste the token here, NOT the password)</span></p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m1-3-t2-p3">When the terminal asks for “Password,” paste the <strong class="text-blue-400">token</strong>, not your password. The password will be rejected.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m1-3-t2-p3">When the terminal asks for “Password,” paste the <strong class="text-blue-400">token</strong>, not your password. The password will be rejected.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -366,30 +366,30 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t2-p4"><strong>Problem:</strong> when running <code class="font-mono text-sm text-red-400">git push</code>, it appears <code class="font-mono text-sm">Authentication failed</code> or <code class="font-mono text-sm">Support for password authentication was removed</code>. <br/><strong>Solution:</strong> this is almost always a token <strong>expired</strong> or you entered the password instead of the token. Generate a new token in Settings &gt; Developer settings &gt; Tokens, and paste it in place of the password when the terminal prompts you.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t2-p4"><strong>Problem:</strong> when running <code class="font-mono text-sm text-red-400">git push</code>, it appears <code class="font-mono text-sm">Authentication failed</code> or <code class="font-mono text-sm">Support for password authentication was removed</code>. <br/><strong>Solution:</strong> this is almost always a token <strong>expired</strong> or you entered the password instead of the token. Generate a new token in Settings &gt; Developer settings &gt; Tokens, and paste it in place of the password when the terminal prompts you.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Conectar local e nuvem             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Connect Local and Cloud</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p1">
         You already have a project with Git on your computer (previous module) and a GitHub account. All that’s left is <strong class="text-emerald-400">start both</strong>. You do this with four main commands: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">remote add</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">push</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">pull</code> e <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-emerald-400">clone</code>.
       </p>
 <!-- remote add + push -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git remote add</code> + <code class="text-emerald-400 font-mono">git push</code> - Send to the cloud</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-3-t3-p2">First, you create an empty repository on GitHub (button <strong>New</strong>). It shows you the URL. Then, in the terminal, inside the project folder:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-3-t3-p2">First, you create an empty repository on GitHub (button <strong>New</strong>). It shows you the URL. Then, in the terminal, inside the project folder:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Point the local project to the cloud repo</p>
 <p class="text-emerald-400">$ git remote add origin https://github.com/yourname/my-site.git</p>
@@ -408,7 +408,7 @@
 <!-- pull -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git pull</code> - Pull changes from the cloud</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-3-t3-p3">When you (or a colleague) change something directly on GitHub, use <code class="font-mono">pull</code> to download these changes to your computer.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-3-t3-p3">When you (or a colleague) change something directly on GitHub, use <code class="font-mono">pull</code> to download these changes to your computer.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git pull</p>
 <p class="text-neutral-300">remote: Enumerating objects: 3, done.</p>
@@ -421,7 +421,7 @@
 <!-- clone -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-emerald-400 font-mono">git clone</code> - Download an entire repo</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m1-3-t3-p4">To start working on a project that already exists in the cloud (yours or someone else's), use <code class="font-mono">clone</code>. It downloads everything and connects the <code class="font-mono">origin</code> automatically.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m1-3-t3-p4">To start working on a project that already exists in the cloud (yours or someone else's), use <code class="font-mono">clone</code>. It downloads everything and connects the <code class="font-mono">origin</code> automatically.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-emerald-400">$ git clone https://github.com/yourname/my-site.git</p>
 <p class="text-neutral-300">Cloning into 'meu-site'...</p>
@@ -435,24 +435,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: the day-to-day cycle
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t3-p5">The routine is always the same: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git pull</code> (get the latest changes) → edit → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git add .</code> → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git commit -m "..."</code> → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>. Pull at the beginning, push at the end.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t3-p5">The routine is always the same: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git pull</code> (get the latest changes) → edit → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git add .</code> → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git commit -m "..."</code> → <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>. Pull at the beginning, push at the end.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: GitHub Pages                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">GitHub Pages: Enable and Publish</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p1">
         Here’s where the magic happens: GitHub takes the code from your repo and <strong class="text-emerald-400">publishes as a real website on the internet</strong>, with its own free address. This is called <strong class="text-emerald-400">GitHub Pages</strong>. In just a few clicks, your HTML becomes a link anyone in the world can open.
       </p>
 <!-- Timeline de ativacao -->
@@ -495,37 +495,37 @@
 <p class="text-emerald-400">✓ Your site is live at</p>
 <p class="text-blue-400">https://seunome.github.io/meu-site/</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m1-3-t4-p2">The address format is <code class="font-mono text-blue-400">usuario.github.io/repo</code>. Click the link and your site opens in the browser, live for the whole world.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m1-3-t4-p2">The address format is <code class="font-mono text-blue-400">usuario.github.io/repo</code>. Click the link and your site opens in the browser, live for the whole world.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t4-p3"><strong>Problem:</strong> I open the URL and it appears <code class="font-mono text-sm">404</code> or a blank page. <br/><strong>Solution:</strong> check three things. (1) Your main file needs to be named <code class="font-mono text-sm">index.html</code> is to be at the root of the repo. (2) The build may not have finished yet, so wait a little longer and reload. (3) The branch selected in Pages must be the one that contains the code (<code class="font-mono text-sm">main</code>).</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t4-p3"><strong>Problem:</strong> I open the URL and it appears <code class="font-mono text-sm">404</code> or a blank page. <br/><strong>Solution:</strong> check three things. (1) Your main file needs to be named <code class="font-mono text-sm">index.html</code> is to be at the root of the repo. (2) The build may not have finished yet, so wait a little longer and reload. (3) The branch selected in Pages must be the one that contains the code (<code class="font-mono text-sm">main</code>).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: IA no codigo - Codex e Copilot     -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">AI in Code: Codex and Copilot</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p1">
         GitHub doesn't just store code: it also offers <strong class="text-emerald-400">artificial intelligence assistants</strong> that write code with you. The most famous are <strong class="text-emerald-400">GitHub Copilot</strong> and models like <strong class="text-emerald-400">Codex</strong>. They autocomplete lines, generate entire functions, and answer your questions inside the editor.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: A Real Copilot
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t5-p2">Think of a flight: you’re the pilot, but there’s a copilot beside you who already knows the route and suggests the next step. You make all the decisions, but they handle the busywork. Copilot does this with code: you start typing, and it suggests the rest in gray. Press Tab to accept, or ignore it.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t5-p2">Think of a flight: you’re the pilot, but there’s a copilot beside you who already knows the route and suggests the next step. You make all the decisions, but they handle the busywork. Copilot does this with code: you start typing, and it suggests the rest in gray. Press Tab to accept, or ignore it.</p>
 </div>
 <!-- O que sao -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -567,24 +567,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: AI speeds things up, but you decide
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t5-p3">These assistants greatly increase productivity, but they sometimes make mistakes. Always <strong class="text-primary">read and understand</strong> what the AI generated before you accept it. Use it as a shortcut for the grunt work, not as a substitute for learning. Whoever understands the code is in charge of the AI, not the other way around.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t5-p3">These assistants greatly increase productivity, but they sometimes make mistakes. Always <strong class="text-primary">read and understand</strong> what the AI generated before you accept it. Use it as a shortcut for the grunt work, not as a substitute for learning. Whoever understands the code is in charge of the AI, not the other way around.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Exercicio                          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-1-3#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Exercise: From Zero to Push</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p1">
         Time to put it all together. You’ll create a repository from scratch, connect it to GitHub, and <strong class="text-emerald-400">send your first project to the cloud</strong>. In the end, your code will be online, saved, and ready to become a website.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -661,12 +661,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> Congratulations!
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-3-t6-p2">Your code now lives in the cloud. You know how to create an account, generate a token, connect local and remote, and publish. In the next module, you'll bring everything together in a <strong class="text-emerald-400">real end-to-end project</strong>: a landing page from scratch through deployment.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t6-p2">Your code now lives in the cloud. You know how to create an account, generate a token, connect local and remote, and publish. In the next module, you'll bring everything together in a <strong class="text-emerald-400">real end-to-end project</strong>: a landing page from scratch through deployment.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -741,8 +741,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

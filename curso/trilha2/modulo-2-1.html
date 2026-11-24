@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Vercel: Deploy em 1 Clique | Do Zero ao Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Do Zero ao Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-1" data-inema-track="2" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e deploy e por que Vercel    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">O Que e Deploy e Por Que Vercel</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">
 <strong class="text-blue-400">Deploy</strong> e o ato de publicar seu projeto na internet, para que qualquer pessoa possa acessar. Ate agora, seu codigo vivia so no seu computador (e talvez no GitHub). Fazer deploy e pegar esse codigo e coloca-lo num servidor sempre ligado, com um endereco que o mundo inteiro pode digitar no navegador. A <strong class="text-blue-400">Vercel</strong> e uma plataforma que faz esse trabalho pesado por voce, de graca, em poucos segundos.
       </p>
 <!-- SVG: Fluxo git push -> Vercel build -> URL/preview -->
@@ -273,7 +273,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: Deploy e Abrir a Loja Pro Publico
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-1-t1-p2">Imagine que voce montou uma loja inteira dentro da sua casa: prateleiras prontas, produtos arrumados, vitrine linda. Mas a porta esta trancada e ninguem de fora sabe que ela existe. <strong>Fazer deploy e abrir essa porta e colocar uma placa na rua.</strong> De repente, qualquer pessoa que passar pode entrar.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-1-t1-p2">Imagine que voce montou uma loja inteira dentro da sua casa: prateleiras prontas, produtos arrumados, vitrine linda. Mas a porta esta trancada e ninguem de fora sabe que ela existe. <strong>Fazer deploy e abrir essa porta e colocar uma placa na rua.</strong> De repente, qualquer pessoa que passar pode entrar.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>Sua casa</strong> = seu computador (so voce ve)</span></li>
 <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>A placa na rua</strong> = a URL publica (o endereco)</span></li>
@@ -285,24 +285,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Por que Vercel e nao um servidor proprio?
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t1-p3">No jeito tradicional, voce precisaria alugar um servidor, instalar sistema operacional, configurar um web server (Nginx), cuidar de certificado de seguranca (HTTPS) e atualizar tudo manualmente. A Vercel faz isso por voce em segundos: HTTPS automatico, atualizacao a cada <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>, e plano gratuito generoso para projetos pessoais. E o caminho mais rapido do codigo ate o site no ar. (Servidor proprio voce aprende na Trilha 3 - tem seu lugar tambem.)</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t1-p3">No jeito tradicional, voce precisaria alugar um servidor, instalar sistema operacional, configurar um web server (Nginx), cuidar de certificado de seguranca (HTTPS) e atualizar tudo manualmente. A Vercel faz isso por voce em segundos: HTTPS automatico, atualizacao a cada <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>, e plano gratuito generoso para projetos pessoais. E o caminho mais rapido do codigo ate o site no ar. (Servidor proprio voce aprende na Trilha 3 - tem seu lugar tambem.)</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Criar conta e conectar o GitHub    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Criar Conta e Conectar o GitHub</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">
         Antes de publicar qualquer coisa, voce precisa de uma <strong class="text-blue-400">conta na Vercel</strong> e conecta-la ao seu GitHub. A boa noticia: voce nem cria senha. Voce entra com a propria conta do GitHub, e a Vercel passa a "enxergar" seus repositorios. Esse e o passo que liga as duas ferramentas.
       </p>
 <!-- Timeline: Passo a passo -->
@@ -347,7 +347,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> O que voce vai ver na tela
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-1-t2-p2">Depois de autorizar, a Vercel te leva para o <strong>Dashboard</strong>. E uma tela escura com o titulo "Overview" e, no centro, um botao grande:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-1-t2-p2">Depois de autorizar, a Vercel te leva para o <strong>Dashboard</strong>. E uma tela escura com o titulo "Overview" e, no centro, um botao grande:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-500"># Dashboard da Vercel (primeira vez)</p>
 <p class="text-blue-400 mt-2">[ + Add New... ]   [ Import Project ]</p>
@@ -360,24 +360,24 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Erro Comum
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t2-p3"><strong>Problema:</strong> "Conectei, mas meu repositorio nao aparece na lista da Vercel." <br/><strong>Solucao:</strong> Quase sempre e porque, ao autorizar, voce escolheu "Only select repositories" e nao incluiu esse repo. Va em <strong>Vercel → Settings → Git</strong> (ou direto no GitHub: Settings → Applications → Vercel) e adicione o repositorio na lista de permitidos. Atualize a pagina e ele aparece.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t2-p3"><strong>Problema:</strong> "Conectei, mas meu repositorio nao aparece na lista da Vercel." <br/><strong>Solucao:</strong> Quase sempre e porque, ao autorizar, voce escolheu "Only select repositories" e nao incluiu esse repo. Va em <strong>Vercel → Settings → Git</strong> (ou direto no GitHub: Settings → Applications → Vercel) e adicione o repositorio na lista de permitidos. Atualize a pagina e ele aparece.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Primeiro deploy automatico         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Primeiro Deploy Automatico</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">
         Agora a parte que da gosto: <strong class="text-blue-400">importar o repositorio e ver o site no ar</strong>. Voce vai apertar pouquissimos botoes. A Vercel le seu codigo, descobre como construir (build), e em segundos te entrega uma URL funcionando. E ai vem o melhor: a partir de agora, todo <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code> atualiza o site sozinho.
       </p>
 <!-- Timeline de passos do deploy -->
@@ -422,13 +422,13 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: A Esteira Automatica
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t3-p2">Pense numa esteira de fabrica. Voce coloca a materia-prima (seu codigo) num ponto, e no outro ponto sai o produto pronto (o site no ar). Voce nao precisa montar nada manualmente: a esteira faz tudo. Depois de configurada uma unica vez, ela trabalha sozinha: cada vez que voce envia codigo novo (<code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>), a esteira liga, monta a nova versao e publica. Isso se chama <strong>deploy continuo</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t3-p2">Pense numa esteira de fabrica. Voce coloca a materia-prima (seu codigo) num ponto, e no outro ponto sai o produto pronto (o site no ar). Voce nao precisa montar nada manualmente: a esteira faz tudo. Depois de configurada uma unica vez, ela trabalha sozinha: cada vez que voce envia codigo novo (<code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">git push</code>), a esteira liga, monta a nova versao e publica. Isso se chama <strong>deploy continuo</strong>.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Dica: O deploy seguinte e ainda mais facil
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t3-p3">Esse passo a passo todo so acontece <strong>na primeira vez</strong>. Depois de importado, voce nunca mais entra na Vercel para publicar. Basta editar seu codigo localmente e rodar:</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t3-p3">Esse passo a passo todo so acontece <strong>na primeira vez</strong>. Depois de importado, voce nunca mais entra na Vercel para publicar. Basta editar seu codigo localmente e rodar:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm mt-3">
 <p class="text-blue-400">$ git add .</p>
 <p class="text-blue-400">$ git commit -m "novo texto na home"</p>
@@ -437,28 +437,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Preview deploys por branch         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Preview Deploys: Cada Branch Ganha uma URL</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">
         Aqui mora um dos recursos mais uteis da Vercel. Quando voce cria uma <strong class="text-blue-400">branch</strong> nova e abre um <strong class="text-blue-400">Pull Request</strong>, a Vercel publica automaticamente uma versao separada do site, com sua propria URL temporaria. Assim voce ve a mudanca rodando de verdade <strong>antes</strong> de mexer no site oficial. A producao continua intacta enquanto voce testa.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> O que voce vai ver no Pull Request
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-1-t4-p2">Voce cria a branch, faz push e abre o PR no GitHub. Em segundos, um robo da Vercel comenta no proprio PR com o link do preview:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-1-t4-p2">Voce cria a branch, faz push e abre o PR no GitHub. Em segundos, um robo da Vercel comenta no proprio PR com o link do preview:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-500"># Comentario automatico no Pull Request</p>
 <p class="text-blue-400 mt-2">✓ Vercel</p>
@@ -509,27 +509,27 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Configuracoes de projeto           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Configuracoes de Projeto: Build, Env e Framework</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">
         Na maioria dos projetos simples, a Vercel acerta tudo sozinha. Mas vale entender <strong class="text-blue-400">tres ajustes</strong> que voce vai encontrar em <strong>Settings</strong>: o comando de build, as variaveis de ambiente e o framework. Saber onde eles ficam te tira de muitos apuros quando um deploy nao funciona como esperado.
       </p>
 <!-- Build Command -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-blue-400 font-mono">Build Command</code> - Como montar o site</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-1-t5-p2">E o comando que a Vercel roda para transformar seu codigo no site final. Sites HTML puros nao precisam. Projetos com framework precisam.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-1-t5-p2">E o comando que a Vercel roda para transformar seu codigo no site final. Sites HTML puros nao precisam. Projetos com framework precisam.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Site HTML/CSS simples:</p>
 <p class="text-neutral-300">(deixe vazio - nao ha build)</p>
@@ -542,7 +542,7 @@
 <!-- Environment Variables -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-blue-400 font-mono">Environment Variables</code> - Segredos do projeto</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-1-t5-p3">Sao valores secretos (chaves de API, senhas, tokens) que voce NAO coloca no codigo. Voce cadastra em <strong>Settings → Environment Variables</strong>, e a Vercel injeta na hora do build, sem expor o segredo no repositorio.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-1-t5-p3">Sao valores secretos (chaves de API, senhas, tokens) que voce NAO coloca no codigo. Voce cadastra em <strong>Settings → Environment Variables</strong>, e a Vercel injeta na hora do build, sem expor o segredo no repositorio.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Exemplo de variavel cadastrada na Vercel:</p>
 <p class="text-neutral-300">Name:   <span class="text-blue-400">API_KEY</span></p>
@@ -554,7 +554,7 @@
 <!-- Framework Preset -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-blue-400 font-mono">Framework Preset</code> - O tipo do projeto</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-1-t5-p4">A Vercel reconhece dezenas de frameworks e ja preenche build e output corretos para cada um. Voce so confirma.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-1-t5-p4">A Vercel reconhece dezenas de frameworks e ja preenche build e output corretos para cada um. Voce so confirma.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">Next.js   <span class="text-neutral-500">→ build automatico, zero config</span></p>
 <p class="text-neutral-300">Vite      <span class="text-neutral-500">→ npm run build, output dist/</span></p>
@@ -565,24 +565,24 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Erro Comum
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t5-p5"><strong>Problema:</strong> "O deploy falhou com 'Build failed' / a pagina abre em branco." <br/><strong>Solucao:</strong> Quase sempre o <strong>Output Directory</strong> esta errado (a Vercel procura o site numa pasta que nao existe) ou faltou cadastrar uma <strong>Environment Variable</strong>. Abra os logs do deploy (botao <strong>View Build Logs</strong>), leia a ultima linha vermelha, e ajuste em Settings. Depois, em <strong>Deployments</strong>, clique nos tres pontinhos → <strong>Redeploy</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t5-p5"><strong>Problema:</strong> "O deploy falhou com 'Build failed' / a pagina abre em branco." <br/><strong>Solucao:</strong> Quase sempre o <strong>Output Directory</strong> esta errado (a Vercel procura o site numa pasta que nao existe) ou faltou cadastrar uma <strong>Environment Variable</strong>. Abra os logs do deploy (botao <strong>View Build Logs</strong>), leia a ultima linha vermelha, e ajuste em Settings. Depois, em <strong>Deployments</strong>, clique nos tres pontinhos → <strong>Redeploy</strong>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Dominios customizados              -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Dominios Customizados</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">
         A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">meu-app.vercel.app</code> funciona perfeitamente, mas para algo profissional voce vai querer um endereco proprio, tipo <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">www.seunome.com</code>. Isso e o <strong class="text-blue-400">dominio customizado</strong>. Voce compra o dominio num registrador (Registro.br, Namecheap, GoDaddy) e o conecta a Vercel.
       </p>
 <!-- Timeline de conexao do dominio -->
@@ -613,22 +613,22 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogia: DNS e a Lista Telefonica
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t6-p2">O <strong>DNS</strong> e como uma lista telefonica gigante da internet. Quando alguem digita <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">seunome.com</code>, o navegador consulta essa lista para descobrir o "numero" (o servidor) onde o site mora. Ao colar os registros DNS, voce esta basicamente escrevendo na lista: "quem procurar por seunome.com, mande para a Vercel". A propagacao e o tempo que essa nova entrada leva pra chegar em todas as listas do mundo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t6-p2">O <strong>DNS</strong> e como uma lista telefonica gigante da internet. Quando alguem digita <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">seunome.com</code>, o navegador consulta essa lista para descobrir o "numero" (o servidor) onde o site mora. Ao colar os registros DNS, voce esta basicamente escrevendo na lista: "quem procurar por seunome.com, mande para a Vercel". A propagacao e o tempo que essa nova entrada leva pra chegar em todas as listas do mundo.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Dica: Comece sem comprar dominio
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t6-p3">Voce nao precisa de dominio proprio para aprender nem para projetos pessoais. A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.vercel.app</code> e gratuita, tem HTTPS e funciona pra sempre. Compre um dominio so quando o projeto for de verdade (portfolio, negocio). E sempre da pra adicionar depois, sem refazer o deploy.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t6-p3">Voce nao precisa de dominio proprio para aprender nem para projetos pessoais. A URL <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.vercel.app</code> e gratuita, tem HTTPS e funciona pra sempre. Compre um dominio so quando o projeto for de verdade (portfolio, negocio). E sempre da pra adicionar depois, sem refazer o deploy.</p>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4">🎉 Voce conseguiu!</h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t6-p4">Se voce chegou ate aqui, ja sabe pegar um projeto do GitHub e coloca-lo no ar com URL propria, previews por branch e ate dominio customizado. Isso e deploy moderno de verdade. No <strong class="text-blue-400">proximo modulo</strong>, voce vai aprender o <strong>Supabase</strong>, para dar um banco de dados e backend ao seu site.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t6-p4">Se voce chegou ate aqui, ja sabe pegar um projeto do GitHub e coloca-lo no ar com URL propria, previews por branch e ate dominio customizado. Isso e deploy moderno de verdade. No <strong class="text-blue-400">proximo modulo</strong>, voce vai aprender o <strong>Supabase</strong>, para dar um banco de dados e backend ao seu site.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
@@ -703,8 +703,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

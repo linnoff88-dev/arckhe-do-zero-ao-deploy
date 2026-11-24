@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>VPS: Tu computadora en la nube | Desde cero hasta el deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">De cero al deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-1" data-inema-track="3" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e um VPS                      -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Qué es un VPS</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">
         VPS significa <strong class="text-purple-400">Virtual Private Server</strong> (Servidor Privado Virtual). En términos sencillos: es un <strong class="text-purple-400">computadora en la nube que alquilas</strong>. No está en tu escritorio, sino en un centro de datos (un galpón gigante lleno de servidores), encendido todo el tiempo, con internet rápido y una dirección fija. Controlas esta computadora por internet, como si estuvieras sentado frente a ella.
       </p>
 <!-- SVG: Seu PC -> Internet -> VPS sempre ligado na nuvem -->
@@ -277,7 +277,7 @@
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: alquilar una computadora en la nube
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-1-t1-p2">Imagina que necesitas una computadora encendida para siempre, pero no quieres dejar tu propia PC encendida día y noche (gastando electricidad, haciendo ruido, con riesgo de apagarse si se corta la energía). Entonces <strong>alquila un</strong>: otra empresa se encarga de la máquina física, la energía, Internet y la refrigeración. Tú solo la usas, pagas por mes y accedes desde cualquier lugar.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-1-t1-p2">Imagina que necesitas una computadora encendida para siempre, pero no quieres dejar tu propia PC encendida día y noche (gastando electricidad, haciendo ruido, con riesgo de apagarse si se corta la energía). Entonces <strong>alquila un</strong>: otra empresa se encarga de la máquina física, la energía, Internet y la refrigeración. Tú solo la usas, pagas por mes y accedes desde cualquier lugar.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Tu PC:</strong> se apaga cuando duermes, queda atrapado en tu casa</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>El VPS:</strong> nunca se apaga, tiene una IP fija y es accesible desde todo el mundo</span></li>
@@ -289,24 +289,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> ¿Por qué no usar solo Vercel?
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t1-p3">En la ruta de aprendizaje 2 usaste Vercel, que es ideal para sitios y front-ends. Pero es <strong>limitada</strong>: no controlas la máquina, no ejecutas procesos largos ni instalas lo que quieres. El VPS te da <strong>control total</strong>: es un Linux de verdad donde instalas bases de datos, bots, APIs pesadas, juegos y automatizaciones que funcionan todo el día. Más poder, más responsabilidad.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t1-p3">En la ruta de aprendizaje 2 usaste Vercel, que es ideal para sitios y front-ends. Pero es <strong>limitada</strong>: no controlas la máquina, no ejecutas procesos largos ni instalas lo que quieres. El VPS te da <strong>control total</strong>: es un Linux de verdad donde instalas bases de datos, bots, APIs pesadas, juegos y automatizaciones que funcionan todo el día. Más poder, más responsabilidad.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Provedores e como escolher         -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Proveedores: DigitalOcean, Hetzner, Contabo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">
         Hay decenas de empresas que alquilan VPS. Para principiantes, destacan tres: <strong class="text-purple-400">DigitalOcean</strong> (la más fácil), <strong class="text-purple-400">Hetzner</strong> (mejor relación precio-rendimiento) y <strong class="text-purple-400">Contabo</strong> (más memoria por el mismo dinero). Todas funcionan igual: creas una cuenta, eliges un plan y en 60 segundos tienes un servidor listo.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
@@ -345,7 +345,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en el sitio del proveedor
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t2-p2">Al abrir cualquiera de estos sitios, encontrarás una tabla de planes parecida a esta:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t2-p2">Al abrir cualquiera de estos sitios, encontrarás una tabla de planes parecida a esta:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Tabla de planes (ejemplo)</p>
 <p class="text-blue-400">Plan       vCPU   RAM     Disco    Precio</p>
@@ -353,7 +353,7 @@
 <p class="text-neutral-300">Standard     2      4 GB    80 GB    ~12/mes</p>
 <p class="text-neutral-300">Pro          4      8 GB    160 GB   ~24/mes</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m3-1-t2-p3"><strong class="text-blue-400">vCPU</strong> = potencia de procesamiento. <strong class="text-blue-400">RAM</strong> = memoria para ejecutar programas. <strong class="text-blue-400">Disco</strong> = espacio para guardar archivos. Para empezar, el plan más barato es suficiente.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m3-1-t2-p3"><strong class="text-blue-400">vCPU</strong> = potencia de procesamiento. <strong class="text-blue-400">RAM</strong> = memoria para ejecutar programas. <strong class="text-blue-400">Disco</strong> = espacio para guardar archivos. Para empezar, el plan más barato es suficiente.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
@@ -374,21 +374,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Contratar o primeiro VPS           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Contrata tu primer VPS</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">
         Crear un VPS lleva menos de dos minutos. El proceso es parecido con cualquier proveedor: respondes cuatro preguntas (<strong class="text-purple-400">región</strong>, <strong class="text-purple-400">tamaño</strong>, <strong class="text-purple-400">sistema</strong> e <strong class="text-purple-400">cómo va a entrar</strong>), haz clic en "Crear" y listo. Vamos paso a paso.
       </p>
 <!-- Timeline: passos da contratacao -->
@@ -460,31 +460,31 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t3-p2"><strong>Problema:</strong> "Creé el VPS, anoté mal la contraseña y ahora no puedo entrar." <br/><strong>Solución:</strong> En el panel del proveedor está la opción de <strong>restablecer la contraseña de root</strong> (Reset Root Password). Genera una nueva contraseña temporal y la envía por correo electrónico. Úsala para iniciar sesión y cámbiala de inmediato. Por eso: anota siempre la contraseña antes de cerrar la pantalla.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t3-p2"><strong>Problema:</strong> "Creé el VPS, anoté mal la contraseña y ahora no puedo entrar." <br/><strong>Solución:</strong> En el panel del proveedor está la opción de <strong>restablecer la contraseña de root</strong> (Reset Root Password). Genera una nueva contraseña temporal y la envía por correo electrónico. Úsala para iniciar sesión y cámbiala de inmediato. Por eso: anota siempre la contraseña antes de cerrar la pantalla.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Primeiro acesso via console web    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Primer acceso desde la consola web</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">
         Con el VPS creado, necesitas <strong class="text-purple-400">entrar en él</strong>. La forma más rápida (y que no requiere configurar nada) es <strong class="text-purple-400">consola web</strong>: una terminal que se abre en el navegador, directamente en el panel del proveedor. Es como sentarte frente al servidor de verdad.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t4-p2">Al hacer clic en el botón "Console" (o "Launch Console") en el panel, se abre una ventana negra que te pide iniciar sesión. Escribe <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">root</code> y es la contraseña que definiste:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t4-p2">Al hacer clic en el botón "Console" (o "Launch Console") en el panel, se abre una ventana negra que te pide iniciar sesión. Escribe <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">root</code> y es la contraseña que definiste:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">Ubuntu 24.04 LTS  meu-vps  tty1</p>
 <p class="text-neutral-300 mt-2">meu-vps login: <span class="text-blue-400">root</span></p>
@@ -493,11 +493,11 @@
 <p class="text-purple-400">Welcome to Ubuntu 24.04 LTS</p>
 <p class="text-purple-400">root@meu-vps:~#</p>
 </div>
-<p class="text-neutral-300 text-sm mt-4" data-inema-block="m3-1-t4-p3">O <strong class="text-blue-400">#</strong> al final indica que has iniciado sesión como root (el jefe del servidor). Ahora, cualquier comando que escribas se ejecuta dentro del VPS, no en tu PC.</p>
+<p class="text-neutral-300 text-sm mt-4" data-ARCKHÉ-block="m3-1-t4-p3">O <strong class="text-blue-400">#</strong> al final indica que has iniciado sesión como root (el jefe del servidor). Ahora, cualquier comando que escribas se ejecuta dentro del VPS, no en tu PC.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Primeros comandos para «poner en marcha» el servidor</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t4-p4">Los mismos comandos de la ruta 1 funcionan aquí. Pruébalos para confirmar que todo está bien:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t4-p4">Los mismos comandos de la ruta 1 funcionan aquí. Pruébalos para confirmar que todo está bien:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># ¿Quién soy en este servidor?</p>
 <p class="text-purple-400">root@meu-vps:~# whoami</p>
@@ -514,37 +514,37 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t4-p5"><strong>Problema:</strong> "Escribo la contraseña, pero no aparece en la pantalla; parece que no funciona." <br/><strong>Solución:</strong> Esto es normal e intencional. En Linux, la contraseña <strong>nunca</strong> aparece mientras escribes (ni siquiera asteriscos). Es una protección para que nadie lo vea por encima de tu hombro. Escribe con calma y presiona Enter. Si te equivocas, te lo vuelve a pedir.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t4-p5"><strong>Problema:</strong> "Escribo la contraseña, pero no aparece en la pantalla; parece que no funciona." <br/><strong>Solución:</strong> Esto es normal e intencional. En Linux, la contraseña <strong>nunca</strong> aparece mientras escribes (ni siquiera asteriscos). Es una protección para que nadie lo vea por encima de tu hombro. Escribe con calma y presiona Enter. Si te equivocas, te lo vuelve a pedir.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: la consola web es solo el comienzo
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t4-p6">La consola web es excelente para el primer acceso y para emergencias (cuando te quedas fuera). Pero para el día a día es incómoda: no puedes pegar texto fácilmente y es más lenta. En el próximo módulo aprenderás <strong>SSH</strong>, que conecta tu terminal directamente al servidor, con las funciones de copiar y pegar funcionando con normalidad.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t4-p6">La consola web es excelente para el primer acceso y para emergencias (cuando te quedas fuera). Pero para el día a día es incómoda: no puedes pegar texto fácilmente y es más lenta. En el próximo módulo aprenderás <strong>SSH</strong>, que conecta tu terminal directamente al servidor, con las funciones de copiar y pegar funcionando con normalidad.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Entendendo Linux no servidor       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Entender Linux en el servidor</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">
         Tu VPS ejecuta <strong class="text-purple-400">Linux</strong>, un sistema operativo distinto de Windows y Mac, pero que sigue la misma lógica de carpetas y comandos que ya viste. Tres conceptos son esenciales: quién es el <strong class="text-purple-400">root</strong>, como son las <strong class="text-purple-400">carpetas</strong> y es como instalar programas con el <strong class="text-purple-400">apt</strong>.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: root es el dueño del edificio
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-1-t5-p2">El usuario <strong>root</strong> y es el administrador absoluto del servidor: puede hacer todo, abrir cualquier puerto, modificar cualquier archivo, instalar y borrar lo que quiera. Es el "dueño del edificio" con la llave maestra. Por eso también es peligroso: un comando incorrecto como root puede dañar todo el sistema.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-1-t5-p2">El usuario <strong>root</strong> y es el administrador absoluto del servidor: puede hacer todo, abrir cualquier puerto, modificar cualquier archivo, instalar y borrar lo que quiera. Es el "dueño del edificio" con la llave maestra. Por eso también es peligroso: un comando incorrecto como root puede dañar todo el sistema.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>root:</strong> poder total, el prompt termina en <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-purple-400">#</code></span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>usuario común:</strong> poderes limitados, el prompt termina en <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-purple-400">$</code></span></li>
@@ -553,7 +553,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Las carpetas principales de Linux</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t5-p3">En Linux todo empieza en la barra <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">/</code> (la raíz). Las carpetas más importantes para ti:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t5-p3">En Linux todo empieza en la barra <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">/</code> (la raíz). Las carpetas más importantes para ti:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-purple-400">/          <span class="text-neutral-400"># la raíz de todo</span></p>
 <p class="text-purple-400">/root      <span class="text-neutral-400"># la carpeta personal del usuario root</span></p>
@@ -566,7 +566,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4"><code class="text-purple-400 font-mono">apt</code> - Instalar programas en el servidor</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t5-p4">En Ubuntu, instalas programas con <strong>apt</strong>, una especie de «tienda de aplicaciones» desde la línea de comandos. No necesitas descargar nada de ningún sitio.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t5-p4">En Ubuntu, instalas programas con <strong>apt</strong>, una especie de «tienda de aplicaciones» desde la línea de comandos. No necesitas descargar nada de ningún sitio.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Instalar un programa (ej.: el editor nano)</p>
 <p class="text-purple-400">root@meu-vps:~# apt install nano</p>
@@ -582,29 +582,29 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t5-p5"><strong>Problema:</strong> "Ejecuté <code class="font-mono text-sm text-red-400">apt install</code> y apareció el error 'Unable to locate package' o 'Could not get lock'." <br/><strong>Solución:</strong> Ejecuta <code class="font-mono text-sm text-purple-400">apt update</code> primero: actualiza la lista de programas disponibles. Sin esto, apt no sabe dónde encontrar lo que pediste. Si aparece "lock", espera unos segundos (se está ejecutando otra actualización) y vuelve a intentarlo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t5-p5"><strong>Problema:</strong> "Ejecuté <code class="font-mono text-sm text-red-400">apt install</code> y apareció el error 'Unable to locate package' o 'Could not get lock'." <br/><strong>Solución:</strong> Ejecuta <code class="font-mono text-sm text-purple-400">apt update</code> primero: actualiza la lista de programas disponibles. Sin esto, apt no sabe dónde encontrar lo que pediste. Si aparece "lock", espera unos segundos (se está ejecutando otra actualización) y vuelve a intentarlo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Atualizacao e manutencao basica    -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Actualización y mantenimiento básico</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">
         Un servidor necesita cuidados, como un auto. Tres tareas sencillas mantienen tu VPS en buen estado: <strong class="text-purple-400">actualizar</strong> los programas, <strong class="text-purple-400">reiniciar</strong> cuando necesito vigilar el <strong class="text-purple-400">espacio en disco</strong>. Haz esto de vez en cuando y tu servidor funcionará sin problemas durante años.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4">🔄 Actualizar todo (la rutina más importante)</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-1-t6-p2">Son dos comandos en secuencia: <strong>update</strong> busca las novedades y <strong>upgrade</strong> instálalo. Hazlo cuando enciendas un VPS nuevo y cada pocas semanas.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-1-t6-p2">Son dos comandos en secuencia: <strong>update</strong> busca las novedades y <strong>upgrade</strong> instálalo. Hazlo cuando enciendas un VPS nuevo y cada pocas semanas.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># 1) Actualizar la lista de paquetes</p>
 <p class="text-purple-400">root@meu-vps:~# apt update</p>
@@ -654,12 +654,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> ¡Felicitaciones!
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-1-t6-p2b">Ya tienes una computadora en la nube encendida 24/7, sabes acceder a ella y mantenerla actualizada. Esta es la base de todo lo que viene en la trilha 3. En el próximo módulo aprenderás <strong class="text-purple-400">SSH</strong>, para acceder al servidor directamente desde tu terminal, de forma segura y cómoda, sin depender de la consola web.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t6-p2b">Ya tienes una computadora en la nube encendida 24/7, sabes acceder a ella y mantenerla actualizada. Esta es la base de todo lo que viene en la trilha 3. En el próximo módulo aprenderás <strong class="text-purple-400">SSH</strong>, para acceder al servidor directamente desde tu terminal, de forma segura y cómoda, sin depender de la consola web.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
@@ -734,8 +734,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

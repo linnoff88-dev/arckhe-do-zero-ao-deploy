@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Tokens y gestión de acceso | De cero al deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">De cero al deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-4" data-inema-track="3" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: Tipos de Token                     -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Tipos de token: API Key, JWT, PAT y OAuth</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">
         Uno <strong class="text-purple-400">token</strong> es un fragmento de texto secreto que demuestra quién eres ante un servicio. En vez de escribir tu usuario y contraseña cada vez, presentas el token y la puerta se abre. Hay varios tipos, cada uno para una situación. Saber cuál usar evita dolores de cabeza y mantiene todo más seguro.
       </p>
 <!-- SVG: App -> Token -> Servico com cofre e rotacao -->
@@ -274,26 +274,26 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">🔑</span> Clave de API</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t1-p2">Una clave simple y fija, como <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">sk_live_a1B2c3...</code>. Identifica la aplicación, no a un usuario. Es ideal para servicios como el envío de correo electrónico, mapas o IA. <strong class="text-purple-400">Cuándo usar:</strong> integración sencilla máquina a máquina.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t1-p2">Una clave simple y fija, como <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">sk_live_a1B2c3...</code>. Identifica la aplicación, no a un usuario. Es ideal para servicios como el envío de correo electrónico, mapas o IA. <strong class="text-purple-400">Cuándo usar:</strong> integración sencilla máquina a máquina.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">🎫</span> JWT</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t1-p3">"JSON Web Token". Un token firmado que lleva información (quién es el usuario, hasta cuándo es válido) dentro de sí mismo. Tiene un plazo de validez corto. <strong class="text-purple-400">Cuándo usar:</strong> sesiones de inicio de sesión en aplicaciones web y móviles.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t1-p3">"JSON Web Token". Un token firmado que lleva información (quién es el usuario, hasta cuándo es válido) dentro de sí mismo. Tiene un plazo de validez corto. <strong class="text-purple-400">Cuándo usar:</strong> sesiones de inicio de sesión en aplicaciones web y móviles.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">👤</span> PAT</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t1-p4">"Personal Access Token". Una clave personal que actúa en tu nombre (ej.: un token de GitHub para hacer push). Reemplaza la contraseña en scripts y herramientas. <strong class="text-purple-400">Cuándo usar:</strong> automatización en tu nombre, como deploy mediante CI.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t1-p4">"Personal Access Token". Una clave personal que actúa en tu nombre (ej.: un token de GitHub para hacer push). Reemplaza la contraseña en scripts y herramientas. <strong class="text-purple-400">Cuándo usar:</strong> automatización en tu nombre, como deploy mediante CI.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">🔗</span> OAuth</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t1-p5">No es un token único, sino un flujo. El usuario hace clic en "Entrar con Google" y autoriza tu app sin darte nunca la contraseña. Al final, recibes un token de acceso. <strong class="text-purple-400">Cuándo usar:</strong> inicio de sesión social y acceso a datos de terceros.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t1-p5">No es un token único, sino un flujo. El usuario hace clic en "Entrar con Google" y autoriza tu app sin darte nunca la contraseña. Al final, recibes un token de acceso. <strong class="text-purple-400">Cuándo usar:</strong> inicio de sesión social y acceso a datos de terceros.</p>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: las llaves de un hotel
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-4-t1-p6">Piensa en un hotel grande:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-4-t1-p6">Piensa en un hotel grande:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Clave de API</strong> = la llave maestra de servicio de la cafetería: abre todo lo de ese sector, siempre es la misma.</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>JWT</strong> = la tarjeta magnética de la habitación: sirve solo por unos días y después deja de funcionar.</span></li>
@@ -302,26 +302,26 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Armazenar tokens no servidor       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Guardar tokens en el servidor de forma segura</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">
         Tener el token es solo la mitad del trabajo. La otra mitad es <strong class="text-purple-400">dónde guardar</strong>. La regla de oro: el token nunca queda escrito en el código. Va en un archivo separado, el <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-purple-400">.env</code>, que solo puede leer el servidor y que Git ignora.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">El archivo <code class="text-purple-400 font-mono">.env</code></h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-4-t2-p2">Un archivo de texto simple, en formato <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">CHAVE=valor</code>, uno por línea:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-4-t2-p2">Un archivo de texto simple, en formato <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">CHAVE=valor</code>, uno por línea:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Crear y editar el archivo en el servidor</p>
 <p class="text-purple-400">$ nano .env</p>
@@ -333,7 +333,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Bloqueando el archivo: <code class="text-purple-400 font-mono">chmod 600</code></h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-4-t2-p3">De forma predeterminada, otros usuarios del servidor pueden leer tus archivos. El comando <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">chmod 600</code> dice: "solo el dueño puede leer y escribir; nadie más".</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-4-t2-p3">De forma predeterminada, otros usuarios del servidor pueden leer tus archivos. El comando <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">chmod 600</code> dice: "solo el dueño puede leer y escribir; nadie más".</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Ver los permisos actuales</p>
 <p class="text-purple-400">$ ls -l .env</p>
@@ -348,7 +348,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-4-t2-p4">Lee la letra pequeña de <code class="bg-dark-900 px-1.5 py-0.5 rounded text-xs font-mono">ls -l</code>. Las primeras 10 indican quién puede modificar el archivo:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-4-t2-p4">Lee la letra pequeña de <code class="bg-dark-900 px-1.5 py-0.5 rounded text-xs font-mono">ls -l</code>. Las primeras 10 indican quién puede modificar el archivo:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">-rw-------   (después de chmod 600)</p>
 <p class="text-neutral-400 mt-2">#  rw- = el propietario puede leer y escribir</p>
@@ -361,31 +361,31 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t2-p5"><strong>Problema:</strong> "Subí mi proyecto a GitHub y el token quedó expuesto públicamente." <br/><strong>Solución:</strong> O <code class="font-mono text-sm text-red-400">.env</code> fue al repositorio porque no estaba en el <code class="font-mono text-sm">.gitignore</code>. Agrega la línea <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">.env</code> al <code class="font-mono text-sm">.gitignore</code> ANTES del primer commit. Si ya se filtró, considera que el token está comprometido: revócalo y genera otro (ver tema 3). Borrar el archivo no basta, sigue en el historial.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t2-p5"><strong>Problema:</strong> "Subí mi proyecto a GitHub y el token quedó expuesto públicamente." <br/><strong>Solución:</strong> O <code class="font-mono text-sm text-red-400">.env</code> fue al repositorio porque no estaba en el <code class="font-mono text-sm">.gitignore</code>. Agrega la línea <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">.env</code> al <code class="font-mono text-sm">.gitignore</code> ANTES del primer commit. Si ya se filtró, considera que el token está comprometido: revócalo y genera otro (ver tema 3). Borrar el archivo no basta, sigue en el historial.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Rotacao e expiracao                -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Rotación y vencimiento: cambiar antes del problema</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">
         Un token que nunca cambia es una bomba de tiempo. Cuanto más tiempo esté vigente, más posibilidades hay de que se filtre (en un log, una captura de pantalla, un backup antiguo). <strong class="text-purple-400">Rotar</strong> y generar una clave nueva cada cierto tiempo y descartar la anterior. <strong class="text-purple-400">Expiración</strong> y que el token caduque automáticamente después de un plazo.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: cambiar la cerradura
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t3-p2">Cuando pierdes una llave de casa, no rezas para que nadie la encuentre: cambias la cerradura. Rotar un token es la misma idea, pero de forma preventiva, cada cierto tiempo, incluso sin tener la certeza de que se filtró. Así, si algún día aparece una copia de la llave antigua por ahí, ya no abre nada.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t3-p2">Cuando pierdes una llave de casa, no rezas para que nadie la encuentre: cambias la cerradura. Rotar un token es la misma idea, pero de forma preventiva, cada cierto tiempo, incluso sin tener la certeza de que se filtró. Así, si algún día aparece una copia de la llave antigua por ahí, ya no abre nada.</p>
 </div>
 <!-- Timeline: ciclo de vida da rotacao -->
 <h3 class="text-lg font-semibold text-white mb-4">El ciclo de rotación, paso a paso</h3>
@@ -436,7 +436,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Error común
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t3-p3"><strong>Problema:</strong> "Revoké el token antiguo y el sitio dejó de funcionar." <br/><strong>Solución:</strong> Revocaste la clave anterior antes de confirmar que la nueva funcionaba. Sigue siempre este orden: genera una nueva, actualízala, pruébala y SOLO ENTONCES revoca la anterior. Mantener ambas válidas durante un período breve evita interrumpir el servicio en medio del cambio.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t3-p3"><strong>Problema:</strong> "Revoké el token antiguo y el sitio dejó de funcionar." <br/><strong>Solución:</strong> Revocaste la clave anterior antes de confirmar que la nueva funcionaba. Sigue siempre este orden: genera una nueva, actualízala, pruébala y SOLO ENTONCES revoca la anterior. Mantener ambas válidas durante un período breve evita interrumpir el servicio en medio del cambio.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -457,28 +457,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Secrets Managers                   -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Secrets Managers: La bóveda profesional</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">
         O <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-purple-400">.env</code> resuelve bien para un servidor. Pero cuando tienes varios servidores, varias personas en el equipo y decenas de secretos, copiar archivos a mano se vuelve una pesadilla. Ahí es donde entran los <strong class="text-purple-400">administradores de secretos</strong>: programas dedicados a guardar y entregar secretos de forma segura.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-4-t4-p2">En vez de abrir un archivo, pides el secreto mediante un comando y aparece al instante (y queda registrado quién lo pidió):</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-4-t4-p2">En vez de abrir un archivo, pides el secreto mediante un comando y aparece al instante (y queda registrado quién lo pidió):</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Ejemplo con Vault</p>
 <p class="text-purple-400">$ vault kv get secret/minha-app</p>
@@ -492,46 +492,46 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">🛡</span> Vault (HashiCorp)</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t4-p3">Bóveda robusta y open source. Guarda secretos, controla quién accede a cada uno e incluso puede generar credenciales temporales que vencen automáticamente. Es más potente, pero requiere más configuración.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t4-p3">Bóveda robusta y open source. Guarda secretos, controla quién accede a cada uno e incluso puede generar credenciales temporales que vencen automáticamente. Es más potente, pero requiere más configuración.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="text-lg font-semibold text-white mb-2"><span class="mr-1">📦</span> Doppler</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-4-t4-p4">Servicio más sencillo y fácil de usar. Centralizas los secretos en un panel y este los inyecta en tus apps y entornos. Un excelente punto de partida para equipos pequeños.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-4-t4-p4">Servicio más sencillo y fácil de usar. Centralizas los secretos en un panel y este los inyecta en tus apps y entornos. Un excelente punto de partida para equipos pequeños.</p>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: la caja fuerte del banco
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t4-p5">Guardar dinero debajo del colchón (el <code class="font-mono text-sm">.env</code> (suelto) funciona hasta cierto punto. Un secrets manager es la bóveda del banco: un solo lugar, con una puerta blindada, que registra cada vez que alguien entra y hasta puede tener llaves que solo funcionan durante un día. No guardas el secreto real en tu máquina; se lo pides a la bóveda cuando lo necesitas.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t4-p5">Guardar dinero debajo del colchón (el <code class="font-mono text-sm">.env</code> (suelto) funciona hasta cierto punto. Un secrets manager es la bóveda del banco: un solo lugar, con una puerta blindada, que registra cada vez que alguien entra y hasta puede tener llaves que solo funcionan durante un día. No guardas el secreto real en tu máquina; se lo pides a la bóveda cuando lo necesitas.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: empieza de forma sencilla
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t4-p6">Para un proyecto personal en un solo VPS, el <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.env</code> con <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">chmod 600</code> ya está muy bien. Adopta un secrets manager solo cuando lo necesites: muchos entornos, mucha gente o demasiados secretos para controlar a mano. La herramienta adecuada para cada escala.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t4-p6">Para un proyecto personal en un solo VPS, el <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">.env</code> con <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">chmod 600</code> ya está muy bien. Adopta un secrets manager solo cuando lo necesites: muchos entornos, mucha gente o demasiados secretos para controlar a mano. La herramienta adecuada para cada escala.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Auditoria de acesso                -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Auditoría: quién usó qué y cuándo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">
         De nada sirve bloquearlo todo si no puedes ver qué pasó. <strong class="text-purple-400">Auditoría de acceso</strong> y mantener un registro (log) de cada uso: qué token, qué acción, de dónde y a qué hora. Cuando algo sale mal, esos logs son tu cámara de seguridad.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Leyendo un log de acceso</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-4-t5-p2">Cada línea cuenta una historia: quién, cuándo, qué y cuál es el resultado.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-4-t5-p2">Cada línea cuenta una historia: quién, cuándo, qué y cuál es el resultado.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Ver los últimos accesos registrados</p>
 <p class="text-purple-400">$ tail -n 5 /var/log/minha-app/access.log</p>
@@ -546,7 +546,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> Qué vas a ver en la pantalla
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-4-t5-p3">Para investigar un token específico, filtra el log. El <code class="bg-dark-900 px-1.5 py-0.5 rounded text-xs font-mono">grep</code> muestra solo las líneas que interesan:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-4-t5-p3">Para investigar un token específico, filtra el log. El <code class="bg-dark-900 px-1.5 py-0.5 rounded text-xs font-mono">grep</code> muestra solo las líneas que interesan:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-purple-400">$ grep "token=deploy" access.log</p>
 <p class="text-neutral-300">10:01 token=deploy acao=push   ip=200.1.1.5 ok</p>
@@ -560,37 +560,37 @@
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el libro de visitas del edificio
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t5-p4">Un edificio bien cuidado tiene portero y libro de registro: nombre, hora de entrada y salida de cada visitante. Si desaparece algo, consultas el libro y descubres quién pasó. El registro de acceso es ese libro de visitas de tus tokens. Sin él, solo descubres que te robaron, nunca quién lo hizo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t5-p4">Un edificio bien cuidado tiene portero y libro de registro: nombre, hora de entrada y salida de cada visitante. Si desaparece algo, consultas el libro y descubres quién pasó. El registro de acceso es ese libro de visitas de tus tokens. Sin él, solo descubres que te robaron, nunca quién lo hizo.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Consejo: nunca registres el secreto en sí
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t5-p5">En el registro, anota el <strong>nombre</strong> del token (p. ej.: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">token=deploy</code>), nunca el valor completo. Si escribes la clave entera en el log, el propio registro de seguridad se convierte en una filtración. Mucha gente suele leer los logs.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t5-p5">En el registro, anota el <strong>nombre</strong> del token (p. ej.: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">token=deploy</code>), nunca el valor completo. Si escribes la clave entera en el log, el propio registro de seguridad se convierte en una filtración. Mucha gente suele leer los logs.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Boas praticas                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-3-4#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-4#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Buenas prácticas: mínimo privilegio y un token por servicio</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">
         Al reunirlo todo, dos reglas sostienen el resto: <strong class="text-purple-400">menor privilegio</strong> (cada token solo puede hacer lo mínimo que necesita) y <strong class="text-purple-400">un token por servicio</strong> (nunca compartas la misma clave entre cosas diferentes). Si sigues esto, una filtración será un rasguño, no una catástrofe.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogía: el llavero del conserje
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t6-p2">Imagina un edificio donde una sola llave abre TODAS las puertas: apartamentos, caja fuerte, garaje. Si cae en la calle, se acabó. Un edificio bien administrado le da a cada persona solo la llave de SU puerta. ¿Perdiste una? Cambias solo esa cerradura. Los tokens funcionan igual: uno por servicio, cada uno con el mínimo de permisos.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t6-p2">Imagina un edificio donde una sola llave abre TODAS las puertas: apartamentos, caja fuerte, garaje. Si cae en la calle, se acabó. Un edificio bien administrado le da a cada persona solo la llave de SU puerta. ¿Perdiste una? Cambias solo esa cerradura. Los tokens funcionan igual: uno por servicio, cada uno con el mínimo de permisos.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -626,12 +626,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> Llegaste al final de la Trilha 3
         </h3>
-<p class="text-neutral-300" data-inema-block="m3-4-t6-p3">Contrataste un VPS, te conectaste por SSH, cerraste los puertos con un firewall y ahora sabes gestionar las claves de tus servicios. Tienes un servidor propio, seguro y bajo control. En la próxima trilha, pondrás tus aplicaciones a funcionar dentro de él de forma organizada, con <strong class="text-purple-400">Docker y automatización</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m3-4-t6-p3">Contrataste un VPS, te conectaste por SSH, cerraste los puertos con un firewall y ahora sabes gestionar las claves de tus servicios. Tienes un servidor propio, seguro y bajo control. En la próxima trilha, pondrás tus aplicaciones a funcionar dentro de él de forma organizada, con <strong class="text-purple-400">Docker y automatización</strong>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
@@ -706,8 +706,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

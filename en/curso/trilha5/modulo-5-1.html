@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Jarvis: Your Personal Assistant | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'teal');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha5/modulo-5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha5/modulo-5-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha5/modulo-5-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,23 +212,23 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="5-1" data-inema-track="5" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="5-1" data-ARCKHÉ-track="5" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e um assistente IA pessoal   -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is a Personal AI Assistant</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t1-p1">
         A personal AI assistant is a program that <strong class="text-teal-400">receives your messages, thinks using a language model, and performs tasks</strong>. You already know ChatGPT in the browser. The difference here is that the assistant lives in YOUR chat (Telegram), replies 24 hours a day, and can do real things: check the weather forecast, save a note, create a reminder. It doesn't just chat: it takes action.
       </p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-teal-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Intern Who Lives in the Chat
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m5-1-t1-p2">Think of a super dedicated intern. You send a message in the chat: "find out how much time is left before the meeting." They read it, understand, check the calendar, and get back to you. You don't need to explain how to search the calendar: they know. That's exactly what your AI assistant is, but digital and available anytime.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m5-1-t1-p2">Think of a super dedicated intern. You send a message in the chat: "find out how much time is left before the meeting." They read it, understand, check the calendar, and get back to you. You don't need to explain how to search the calendar: they know. That's exactly what your AI assistant is, but digital and available anytime.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">•</span><span><strong>You send:</strong> a natural language message ("summarize this text for me")</span></li>
 <li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">•</span><span><strong>It thinks:</strong> the AI model interprets what you want</span></li>
@@ -240,24 +240,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Why “Jarvis”?
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t1-p3">Jarvis is Iron Man's assistant in the movies: you speak, he understands, and he gets things done. Your Jarvis won't pilot an armored suit, but he'll help you in your day-to-day life. The concept is the same: a <strong>an assistant that listens to natural language and executes</strong>. You'll discover that putting one together is simpler than it seems: just combine three pieces (a chat, a brain, and a few tools).</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t1-p3">Jarvis is Iron Man's assistant in the movies: you speak, he understands, and he gets things done. Your Jarvis won't pilot an armored suit, but he'll help you in your day-to-day life. The concept is the same: a <strong>an assistant that listens to natural language and executes</strong>. You'll discover that putting one together is simpler than it seems: just combine three pieces (a chat, a brain, and a few tools).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: Arquitetura basica                 -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">The Basic Architecture</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t2-p1">
         Every assistant follows the same four-step flow: <strong class="text-teal-400">the bot receives the message, the AI model thinks, the tools run, and the response comes back</strong>. Understanding this path makes everything easier, because each piece you build in the next topics fits into this diagram.
       </p>
 <!-- SVG: Fluxo do assistente -->
@@ -328,24 +328,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: just three pieces
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t2-p2">At its core, the whole assistant fits into three pieces: <strong class="text-primary">the chat</strong> (Telegram, where the conversation happens), <strong class="text-primary">the brain</strong> (the LLM, which thinks) and <strong class="text-primary">the tools</strong> (functions that perform actions). If you always know which piece you’re working on, you’ll never get lost in the code.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t2-p2">At its core, the whole assistant fits into three pieces: <strong class="text-primary">the chat</strong> (Telegram, where the conversation happens), <strong class="text-primary">the brain</strong> (the LLM, which thinks) and <strong class="text-primary">the tools</strong> (functions that perform actions). If you always know which piece you’re working on, you’ll never get lost in the code.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Telegram Bot API                   -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Creating the Telegram Bot</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t3-p1">
         Telegram has an official, free way to create bots: the <strong class="text-teal-400">BotFather</strong>. It’s a bot that creates bots. You talk to it, give your assistant a name, and get a <strong class="text-teal-400">token</strong> (a unique password that gives your code control of the bot). Without a token, your code can't send or receive messages.
       </p>
 <!-- Timeline: criar o bot -->
@@ -412,30 +412,30 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t3-p2"><strong>Problem:</strong> "I pasted the token into a file and pushed it to GitHub. Now it’s leaked." <br/><strong>Solution:</strong> The token is a password. Anyone who has it controls your bot. Never put the token directly in your code or in a public repository. Use a file <code class="font-mono text-sm text-red-400">.env</code> (you'll see this in topic 6) and add <code class="font-mono text-sm text-red-400">.env</code> no <code class="font-mono text-sm text-red-400">.gitignore</code>. If it leaked, contact BotFather and use <code class="font-mono text-sm text-red-400">/revoke</code> to generate a new token.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t3-p2"><strong>Problem:</strong> "I pasted the token into a file and pushed it to GitHub. Now it’s leaked." <br/><strong>Solution:</strong> The token is a password. Anyone who has it controls your bot. Never put the token directly in your code or in a public repository. Use a file <code class="font-mono text-sm text-red-400">.env</code> (you'll see this in topic 6) and add <code class="font-mono text-sm text-red-400">.env</code> no <code class="font-mono text-sm text-red-400">.gitignore</code>. If it leaked, contact BotFather and use <code class="font-mono text-sm text-red-400">/revoke</code> to generate a new token.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Conectar com Claude/GPT            -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Connecting the Brain: Claude or GPT</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t4-p1">
         Now your bot needs a brain. Instead of programming rules like “if the message is X, reply with Y,” you send the user’s message to an <strong class="text-teal-400">AI model</strong> (Claude from Anthropic or GPT from OpenAI), and it returns the answer. Technically, this is a <strong class="text-teal-400">API call</strong>: your code sends a request over the internet and gets the response back.
       </p>
 <!-- Codigo: chamada simples ao bot -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">The bot that only responds (no AI yet)</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m5-1-t4-p2">Start simple: receive a message and repeat it. Here's how in Python with the library <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">python-telegram-bot</code>.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m5-1-t4-p2">Start simple: receive a message and repeat it. Here's how in Python with the library <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">python-telegram-bot</code>.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># install the library</p>
 <p class="text-teal-400">$ pip install python-telegram-bot anthropic</p>
@@ -451,7 +451,7 @@
 <h3 class="text-lg font-semibold text-teal-400 mb-4 flex items-center">
 <span class="mr-2">🤖</span> Now with an AI brain
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m5-1-t4-p3">Instead of repeating the text, you send the message to the model and return its response. The "API key" is the password that gives you access to the model (get one from console.anthropic.com or platform.openai.com).</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m5-1-t4-p3">Instead of repeating the text, you send the message to the model and return its response. The "API key" is the password that gives you access to the model (get one from console.anthropic.com or platform.openai.com).</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">from anthropic import Anthropic</p>
 <p class="text-neutral-300">cliente = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])</p>
@@ -484,30 +484,30 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: start with the cheaper model
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t4-p4">Each API call costs money (a few cents, but it adds up). While you're testing and making mistakes, use a small, inexpensive model (like Haiku or GPT-mini). Once the assistant is polished, you can change one line (the model name) to use a more powerful one. That way, you won't waste money while learning.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t4-p4">Each API call costs money (a few cents, but it adds up). While you're testing and making mistakes, use a small, inexpensive model (like Haiku or GPT-mini). Once the assistant is polished, you can change one line (the model name) to use a more powerful one. That way, you won't waste money while learning.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Skills e comandos                  -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Skills and Commands</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t5-p1">
         So far, your Jarvis only chats. For it to <strong class="text-teal-400">perform actions</strong>, you create commands. In Telegram, commands start with a slash: <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-teal-400">/start</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-teal-400">/ajuda</code>, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-teal-400">/nota</code>. Each command points to a function in your code. It's the simplest way to give your assistant "skills".
       </p>
 <!-- Codigo: mapear comandos -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Mapping /command to an action</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m5-1-t5-p2">You register a <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">CommandHandler</code> for each command. When the user types <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">/nota comprar pao</code>, the function receives the text and acts.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m5-1-t5-p2">You register a <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">CommandHandler</code> for each command. When the user types <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs font-mono">/nota comprar pao</code>, the function receives the text and acts.</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-300">from telegram.ext import CommandHandler</p>
 <p class="text-neutral-300 mt-2">async def cmd_start(update, ctx):</p>
@@ -555,24 +555,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: commands in the Telegram menu
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t5-p3">Go back to BotFather and use <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">/setcommands</code> to register the list of commands. That way, when you type "/" in the chat, a nice menu appears with the available commands. It's a small detail that makes your Jarvis look professional.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t5-p3">Go back to BotFather and use <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">/setcommands</code> to register the list of commands. That way, when you type "/" in the chat, a nice menu appears with the available commands. It's a small detail that makes your Jarvis look professional.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Deploy no VPS                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-5-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-5-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Deploy: Running 24/7 on the VPS</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t6-p1">
         Your Jarvis only responds while the code is running. On your computer, it stops when you close the terminal or turn off the machine. To respond at any time, it needs to live on a <strong class="text-teal-400">VPS</strong> (the Trilha 3 server) and run as a <strong class="text-teal-400">systemd service</strong>, which starts automatically and restarts if it crashes.
       </p>
 <!-- Passo a passo do deploy -->
@@ -623,7 +623,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t6-p2"><strong>Problem:</strong> "The service won’t start, and the status says <code class="font-mono text-sm text-red-400">failed</code>." <br/><strong>Solution:</strong> Almost always, it’s a wrong path or a missing variable. Check the logs with <code class="font-mono text-sm text-red-400">journalctl -u jarvis -n 50</code>. Check whether the <code class="font-mono text-sm text-red-400">WorkingDirectory</code> exists, if the <code class="font-mono text-sm text-red-400">.env</code> has both tokens and whether the Python path is correct (test with <code class="font-mono text-sm text-red-400">which python3</code>).</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t6-p2"><strong>Problem:</strong> "The service won’t start, and the status says <code class="font-mono text-sm text-red-400">failed</code>." <br/><strong>Solution:</strong> Almost always, it’s a wrong path or a missing variable. Check the logs with <code class="font-mono text-sm text-red-400">journalctl -u jarvis -n 50</code>. Check whether the <code class="font-mono text-sm text-red-400">WorkingDirectory</code> exists, if the <code class="font-mono text-sm text-red-400">.env</code> has both tokens and whether the Python path is correct (test with <code class="font-mono text-sm text-red-400">which python3</code>).</p>
 </div>
 <!-- Grid Fazer / Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -648,12 +648,12 @@
 <h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center">
 <span class="mr-2">🏆</span> Congratulations!
         </h3>
-<p class="text-neutral-300" data-inema-block="m5-1-t6-p3">If you've made it this far, you have an AI assistant that lives in your Telegram, thinks with Claude or GPT, runs commands, and operates 24 hours a day on your server. This is the skeleton of any assistant. In the next module, you'll dive deeper into your Jarvis's brain and give it richer memory and reasoning.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m5-1-t6-p3">If you've made it this far, you have an AI assistant that lives in your Telegram, thinks with Claude or GPT, runs commands, and operates 24 hours a day on your server. This is the skeleton of any assistant. In the next module, you'll dive deeper into your Jarvis's brain and give it richer memory and reasoning.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -728,8 +728,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

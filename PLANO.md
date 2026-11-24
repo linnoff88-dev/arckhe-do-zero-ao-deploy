@@ -5,7 +5,7 @@ Curso para **iniciantes absolutos** que nao sabem nada de programacao/infraestru
 Tom: passo a passo, didatico, muitos exemplos de terminal com output esperado, diagramas SVG mostrando conceitos visuais, boxes "O que voce vai ver na tela", boxes de erro comum + solucao.
 
 ## Course ID: `dzd`
-## Formato: formato-curso-v2 (INEMA.CLUB)
+## Formato: formato-curso-v2 (ARCKHÉ AI)
 
 ## Estrutura - 5 Trilhas
 

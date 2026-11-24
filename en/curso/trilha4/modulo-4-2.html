@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dzd" name="inema-course"/>
+<meta content="dzd" name="ARCKHÉ-course"/>
 <title>Docker Compose: Multi-Services | From Zero to Deploy</title>
 <!-- ANTI-FOUC: script bloqueante ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,7 +77,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"dzd","tracks":[{"n":"1","title":"Terminal & Git","modules":[{"id":"1-1","title":"O Terminal","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Git Essencial","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"GitHub e Pages","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Projeto: Landing Page","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Deploy Moderno","modules":[{"id":"2-1","title":"Vercel","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Supabase","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"APIs","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Variaveis de Ambiente","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Servidor Proprio","modules":[{"id":"3-1","title":"VPS","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"SSH","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Firewall","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Tokens e Acesso","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Docker & Automacao","modules":[{"id":"4-1","title":"Docker Basico","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Docker Compose","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Systemd","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Cron Jobs","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]},{"n":"5","title":"Assistentes IA","modules":[{"id":"5-1","title":"Jarvis","topics":6,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Intelecto","topics":6,"href":"curso/trilha5/modulo-5-2.html"}]}]}
   </script>
 <style>
@@ -133,8 +133,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/do-zero-ao-deploy/curso/trilha4/modulo-4-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/en/curso/trilha4/modulo-4-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/do-zero-ao-deploy/es/curso/trilha4/modulo-4-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">From Zero to Deploy</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -212,16 +212,16 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="4-2" data-inema-track="4" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4" id="conteudo">
 <!-- ============================================ -->
 <!-- TOPICO 1: O que e o Compose                  -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-1" id="topico-1">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">What Is Docker Compose</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t1-p1">
         In the previous module, you deployed <strong class="text-amber-400">one container at a time</strong>, manually, with <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">docker run</code>. It works for one container. But what if your site needs three at the same time: the app, the database, and a cache? Type three huge commands every time and remember each port, volume, and connection? Forget it. The <strong class="text-amber-400">Docker Compose</strong> solves this: you describe everything in a file and bring up the entire stack with a single command.
       </p>
 <!-- SVG: compose.yml -> varios containers numa rede + volume -->
@@ -286,7 +286,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">🧠</span> Analogy: The Orchestra Conductor
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-2-t1-p2">Imagine an orchestra. Each musician (container) knows how to play their instrument on their own: the app plays, the database plays, the cache plays. But if everyone starts whenever they want, the result is noise. The <strong class="text-amber-400">maestro</strong> (Compose) reads the score (the file <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">docker-compose.yml</code>) and governs them all together: who starts first, who talks to whom, and in what tone.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-2-t1-p2">Imagine an orchestra. Each musician (container) knows how to play their instrument on their own: the app plays, the database plays, the cache plays. But if everyone starts whenever they want, the result is noise. The <strong class="text-amber-400">maestro</strong> (Compose) reads the score (the file <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">docker-compose.yml</code>) and governs them all together: who starts first, who talks to whom, and in what tone.</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span>A <strong>sheet music</strong> = the file <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">docker-compose.yml</code></span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span>The <strong>musicians</strong> = each service (app, database, cache)</span></li>
@@ -297,7 +297,7 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Docker Compose is already included
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t1-p3">If you installed modern Docker (Docker Desktop or the recent Docker Engine on Linux), Compose <strong>already installed</strong> as a subcommand: you call <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">docker compose</code> (with a space). On older machines, the command was <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker-compose</code> (with a hyphen). Both do the same thing; in this module, we use the newer form with a space.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t1-p3">If you installed modern Docker (Docker Desktop or the recent Docker Engine on Linux), Compose <strong>already installed</strong> as a subcommand: you call <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">docker compose</code> (with a space). On older machines, the command was <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">docker-compose</code> (with a hyphen). Both do the same thing; in this module, we use the newer form with a space.</p>
 </div>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm mb-6">
 <p class="text-neutral-400"># Check whether Compose is available</p>
@@ -305,21 +305,21 @@
 <p class="text-neutral-300">Docker Compose version v2.27.0</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 2: docker-compose.yml basico          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">The Basic docker-compose.yml File</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t2-p1">
         All the magic lives in a single text file called <strong class="text-amber-400">docker-compose.yml</strong>. It’s written in <strong class="text-amber-400">YAML</strong>, a simple format based on <strong class="text-amber-400">indentation</strong> (spaces at the beginning of the line). The golden rule: indentation determines what goes inside what. We’ll go from the simplest to the most complete.
       </p>
 <!-- Bloco YAML basico -->
@@ -354,13 +354,13 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> About the “version:” at the top
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t2-p2">In older tutorials, you’ll see a line <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">version: "3.8"</code> at the beginning of the file. In modern Compose (v2), this line is <strong>optional and ignored</strong>: you can start directly at <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">services:</code>. If an example file has the <code class="font-mono text-sm">version:</code>, don't worry, it still works.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t2-p2">In older tutorials, you’ll see a line <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">version: "3.8"</code> at the beginning of the file. In modern Compose (v2), this line is <strong>optional and ignored</strong>: you can start directly at <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono">services:</code>. If an example file has the <code class="font-mono text-sm">version:</code>, don't worry, it still works.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t2-p3"><strong>Problem:</strong> "yaml: line 4: mapping values are not allowed in this context" or the stack won't start. <br/><strong>Solution:</strong> Almost always, it’s <strong>incorrect indentation</strong>. YAML <strong>doesn't accept Tab</strong>, just spaces. Always use 2 spaces per level and never mix tabs and spaces. In VS Code, turn on "show whitespace" to spot the problem.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t2-p3"><strong>Problem:</strong> "yaml: line 4: mapping values are not allowed in this context" or the stack won't start. <br/><strong>Solution:</strong> Almost always, it’s <strong>incorrect indentation</strong>. YAML <strong>doesn't accept Tab</strong>, just spaces. Always use 2 spaces per level and never mix tabs and spaces. In VS Code, turn on "show whitespace" to spot the problem.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
@@ -381,28 +381,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 3: Servicos, redes e volumes          -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Services, Networks, and Volumes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t3-p1">
         Three concepts solve 90% of cases: <strong class="text-amber-400">services</strong> (the containers), <strong class="text-amber-400">networks</strong> (how they communicate) and <strong class="text-amber-400">volumes</strong> (where the data is stored). The great thing about Compose: it creates an automatic network for your stack, and inside it <strong>one service calls the other by name</strong>.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">👁</span> What you’ll see: communication by name
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-2-t3-p2">You don’t use an IP. If the database service is called <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm">banco</code>, the app connects to it through the URL using the service name as the address:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-2-t3-p2">You don’t use an IP. If the database service is called <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm">banco</code>, the app connects to it through the URL using the service name as the address:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Inside the app container, the database connection looks like this:</p>
 <p class="text-amber-400">DATABASE_URL=postgres://user:senha@<span class="text-blue-400">database</span>:5432/meubanco</p>
@@ -412,7 +412,7 @@
 <!-- Redes -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Network: ready to go by default</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-2-t3-p3">When you bring up the stack, Compose creates a network just for it. All services join that network automatically and can reach each other by name. You only declare networks manually when you want to isolate groups (e.g., separate the frontend from the backend).</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-2-t3-p3">When you bring up the stack, Compose creates a network just for it. All services join that network automatically and can reach each other by name. You only declare networks manually when you want to isolate groups (e.g., separate the frontend from the backend).</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-amber-400">services<span class="text-neutral-300">:</span></p>
 <p class="text-amber-400 ml-4">app<span class="text-neutral-300">:</span></p>
@@ -424,7 +424,7 @@
 <!-- Volumes -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Volume: so the data doesn’t disappear</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-2-t3-p4">A container is disposable: if you remove the database container, the data goes with it. The <strong class="text-amber-400">volume</strong> stores the data <strong>outside</strong> from the container, in a place that survives recreation. Declare it at the root and use it inside the service:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-2-t3-p4">A container is disposable: if you remove the database container, the data goes with it. The <strong class="text-amber-400">volume</strong> stores the data <strong>outside</strong> from the container, in a place that survives recreation. Declare it at the root and use it inside the service:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-amber-400">services<span class="text-neutral-300">:</span></p>
 <p class="text-amber-400 ml-4">database<span class="text-neutral-300">:</span></p>
@@ -441,24 +441,24 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t3-p5"><strong>Problem:</strong> "Every time I run <code class="font-mono text-sm text-red-400">docker compose down</code> my bank resets." <br/><strong>Solution:</strong> You’re missing the <strong>volume</strong>. Without a volume, the data lives inside the container and disappears when it's removed. Declare a named volume for the database. Also watch out for <code class="font-mono text-sm text-red-400">down -v</code>: o <code class="font-mono text-sm text-red-400">-v</code> deliberately deletes the volumes.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t3-p5"><strong>Problem:</strong> "Every time I run <code class="font-mono text-sm text-red-400">docker compose down</code> my bank resets." <br/><strong>Solution:</strong> You’re missing the <strong>volume</strong>. Without a volume, the data lives inside the container and disappears when it's removed. Declare a named volume for the database. Also watch out for <code class="font-mono text-sm text-red-400">down -v</code>: o <code class="font-mono text-sm text-red-400">-v</code> deliberately deletes the volumes.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 4: Subir uma stack completa           -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Bring Up a Complete Stack: App + Database</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t4-p1">
         It's time to bring everything together. Let's build a real stack: a <strong class="text-amber-400">web app</strong> that communicates with a <strong class="text-amber-400">PostgreSQL database</strong>, with a volume so the data doesn't disappear. One file, one command, two containers talking to each other.
       </p>
 <!-- Arquivo completo -->
@@ -541,24 +541,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">💡</span> Tip: run up without -d to see everything at once
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t4-p2">The first time, run <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">docker compose up</code> <strong>without</strong> o <code class="font-mono text-sm">-d</code>. The logs from all services appear mixed together on the screen, live. Great for seeing if anything went wrong during startup. When everything is set, bring it down with <code class="font-mono text-sm">Ctrl+C</code> and bring it back up with <code class="font-mono text-sm">-d</code>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t4-p2">The first time, run <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-primary">docker compose up</code> <strong>without</strong> o <code class="font-mono text-sm">-d</code>. The logs from all services appear mixed together on the screen, live. Great for seeing if anything went wrong during startup. When everything is set, bring it down with <code class="font-mono text-sm">Ctrl+C</code> and bring it back up with <code class="font-mono text-sm">-d</code>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 5: Logs e debug                       -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Logs and Debugging: When Something Breaks</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t5-p1">
         Did you bring up the stack and the site won’t open? Don’t worry, that’s normal. Compose gives you three tools to investigate: view the <strong class="text-amber-400">logs</strong> (what each service is saying), see the <strong class="text-amber-400">state</strong> of the containers, and <strong class="text-amber-400">go inside</strong> from a container to take a closer look.
       </p>
 <!-- logs -->
@@ -592,7 +592,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center">
 <span class="mr-2">🔎</span> <code class="font-mono">exec</code> - Enter a container
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m4-2-t5-p2">Sometimes you need to look inside: run a command, open the database client, check a file. The <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">exec</code> run a command inside a container that is already running:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m4-2-t5-p2">Sometimes you need to look inside: run a command, open the database client, check a file. The <code class="bg-dark-700 px-1.5 py-0.5 rounded text-sm font-mono text-amber-400">exec</code> run a command inside a container that is already running:</p>
 <div class="bg-dark-900 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># Open a terminal inside the app container</p>
 <p class="text-amber-400">$ docker compose exec app sh</p>
@@ -607,30 +607,30 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">⚠️</span> Common Error
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t5-p3"><strong>Problem:</strong> "The app starts, but can’t connect to the database: connection refused." <br/><strong>Solution:</strong> O <code class="font-mono text-sm text-red-400">depends_on</code> ensures the <strong>order</strong> of startup, but doesn’t wait for the database to become <strong>ready</strong> to accept connections (it takes a few seconds). Simple solution: make the app try to reconnect a few times. Robust solution: use <code class="font-mono text-sm text-red-400">healthcheck</code> in the database + <code class="font-mono text-sm text-red-400">condition: service_healthy</code> in depends_on.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t5-p3"><strong>Problem:</strong> "The app starts, but can’t connect to the database: connection refused." <br/><strong>Solution:</strong> O <code class="font-mono text-sm text-red-400">depends_on</code> ensures the <strong>order</strong> of startup, but doesn’t wait for the database to become <strong>ready</strong> to accept connections (it takes a few seconds). Simple solution: make the app try to reconnect a few times. Robust solution: use <code class="font-mono text-sm text-red-400">healthcheck</code> in the database + <code class="font-mono text-sm text-red-400">condition: service_healthy</code> in depends_on.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <!-- ============================================ -->
 <!-- TOPICO 6: Atualizacao e rollback             -->
 <!-- ============================================ -->
-<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-4-2#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-4-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Updates and Rollback</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t6-p1">
         Your application is live, and you want to publish a new version. Or worse: you published it and something went wrong; you need to <strong class="text-amber-400">go back</strong> fast. With Compose, updating and rolling back versions take just a few commands. The key is to pin the <strong class="text-amber-400">image tag</strong> to always know which version is running.
       </p>
 <!-- Atualizar -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Update to a new version</h3>
-<p class="text-neutral-300 text-sm mb-4" data-inema-block="m4-2-t6-p2">Suppose your image in the file was <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">meu-app:1.4</code> and the new version and the <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">1.5</code>. You change the tag in the file and update only what changed:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m4-2-t6-p2">Suppose your image in the file was <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">meu-app:1.4</code> and the new version and the <code class="bg-dark-700 px-1.5 py-0.5 rounded text-xs">1.5</code>. You change the tag in the file and update only what changed:</p>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm">
 <p class="text-neutral-400"># 1. Edit the compose file: image: meu-app:1.4  -&gt;  image: meu-app:1.5</p>
 <p class="text-neutral-400 mt-3"># 2. Download the new image from the registry</p>
@@ -684,12 +684,12 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">🏆</span> You can now run a real stack
         </h3>
-<p class="text-neutral-300" data-inema-block="m4-2-t6-p3">With the app, database, and volume in one file, starting everything with one command, reading logs, accessing containers, and rolling back a version when needed, you already have the essentials of local orchestration. In the next module, you'll learn how to build this stack <strong class="text-amber-400">start on its own</strong> when the server starts, with the <strong class="text-amber-400">systemd</strong>.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m4-2-t6-p3">With the app, database, and volume in one file, starting everything with one command, reading logs, accessing containers, and rolling back a version when needed, you already have the essentials of local orchestration. In the next module, you'll learn how to build this stack <strong class="text-amber-400">start on its own</strong> when the server starts, with the <strong class="text-amber-400">systemd</strong>.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span>
-<span class="inema-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">○</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -764,8 +764,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>
